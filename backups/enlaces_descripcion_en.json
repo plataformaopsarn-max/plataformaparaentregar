@@ -2074,5 +2074,21 @@
   {
     "id": 1,
     "proposito_descripcion_en": "Establishes the comprehensive regulatory framework for Good Clinical Practice (GCP) and the evaluation and oversight of clinical pharmacology studies conducted for marketing-authorization purposes. Adopts the ICH E6(R3) Guideline and repeals the previous regulation (Disp. 6677/10), consolidating all requirements into a single regulatory instrument."
+  },
+  {
+    "id": 541,
+    "proposito_descripcion_en": "Notice of October 14, 2026 on the pilot that allows certain academic pediatric standard-of-care trials to start without a clinical trial application, after confirmation by Health Canada."
+  },
+  {
+    "id": 542,
+    "proposito_descripcion_en": "October 2026 guidance on trials with activities outside the site: home visits, digital tools, electronic consent and direct shipment of the drug, under the oversight of the qualified investigator."
+  },
+  {
+    "id": 543,
+    "proposito_descripcion_en": "Notice of November 4, 2026 on the phased implementation of ICH M11 for the structure and content of clinical trial protocols."
+  },
+  {
+    "id": 544,
+    "proposito_descripcion_en": "Parliamentary record of the bill that would reform the federal private-sector privacy law, useful to follow its progress."
   }
 ]

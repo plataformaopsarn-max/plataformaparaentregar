@@ -2610,6 +2610,46 @@
     "peso": 2
   },
   {
+    "id": 541,
+    "pais": "Canadá",
+    "fecha_de_relevamiento": "noviembre 2026",
+    "question_code": 7.3,
+    "titulo": "Health Canada launches pilot for select academic-led pediatric standard of care clinical trials: Notice",
+    "proposito_descripcion": "Aviso del 14 de octubre de 2026 sobre el piloto que permite iniciar ciertos ensayos pediátricos académicos de tratamiento estándar sin solicitud de ensayo clínico, con confirmación previa de Health Canada.",
+    "enlace": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/announcements/pilot-pediatric-standard-care-clinical-trials-notice.html",
+    "peso": 2
+  },
+  {
+    "id": 542,
+    "pais": "Canadá",
+    "fecha_de_relevamiento": "noviembre 2026",
+    "question_code": 7.3,
+    "titulo": "Guidance for clinical trials with decentralized elements",
+    "proposito_descripcion": "Guía de octubre de 2026 sobre ensayos con actividades fuera del centro: domicilios, herramientas digitales, consentimiento electrónico y envío directo del producto, bajo supervisión del investigador calificado.",
+    "enlace": "https://www.canada.ca/content/dam/hc-sc/documents/services/drugs-health-products/drug-products/applications-submissions/guidance-documents/clinical-trials-decentralized-elements/clinical-trials-decentralized-elements.pdf",
+    "peso": 3
+  },
+  {
+    "id": 543,
+    "pais": "Canadá",
+    "fecha_de_relevamiento": "noviembre 2026",
+    "question_code": 7.3,
+    "titulo": "Phased implementation of ICH M11: Clinical electronic Structured Harmonised Protocol (CeSHarP) – Notice to stakeholders",
+    "proposito_descripcion": "Aviso del 4 de noviembre de 2026 sobre la implementación por fases de la guía ICH M11 para la estructura y el contenido de los protocolos de ensayo.",
+    "enlace": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/announcements/phased-implementation-ich-m11-clinical-electronic-structured-harmonised-protocol-notice.html",
+    "peso": 2
+  },
+  {
+    "id": 544,
+    "pais": "Canadá",
+    "fecha_de_relevamiento": "noviembre 2026",
+    "question_code": 7.1,
+    "titulo": "Bill C-36 (Protecting Privacy and Consumer Data Act) - LEGISinfo",
+    "proposito_descripcion": "Ficha parlamentaria del proyecto de ley que reformaría la ley federal de privacidad del sector privado; permite seguir su trámite.",
+    "enlace": "https://www.parl.ca/legisinfo/en/bill/45-1/C-36",
+    "peso": 2
+  },
+  {
     "id": 299,
     "pais": "Venezuela",
     "fecha_de_relevamiento": "21/10/2025",
