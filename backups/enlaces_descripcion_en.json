@@ -2090,5 +2090,33 @@
   {
     "id": 544,
     "proposito_descripcion_en": "Parliamentary record of the bill that would reform the federal private-sector privacy law, useful to follow its progress."
+  },
+  {
+    "id": 545,
+    "proposito_descripcion_en": "Creates the National Bioethics Commission within the Ministry of Health and its Federal Advisory Council on Research Ethics, responsible for national accreditation of Research Ethics Committees."
+  },
+  {
+    "id": 546,
+    "proposito_descripcion_en": "Approves the internal regulations of the National Bioethics Commission, creates the REC Accreditation Unit, and repeals Resoluciones 1002/2016, 2026/2016 and 1727/2018."
+  },
+  {
+    "id": 547,
+    "proposito_descripcion_en": "Approves ANMAT's current fee schedule for medicinal products; Section F of Annex I sets the fees for clinical pharmacology study procedures."
+  },
+  {
+    "id": 548,
+    "proposito_descripcion_en": "ANMAT instructions (version 00, effective 09/2026) for requesting the pre-submission meeting provided for in Annex III of Disposición ANMAT 7516/2025."
+  },
+  {
+    "id": 549,
+    "proposito_descripcion_en": "ANMAT instructions (version 01, effective 04/2026) for authorizing sites that conduct phase 1 first-in-human studies."
+  },
+  {
+    "id": 550,
+    "proposito_descripcion_en": "ANMAT guidelines for Argentina on contraception, pregnancy and breastfeeding in clinical pharmacology studies for HIV treatment or prevention."
+  },
+  {
+    "id": 551,
+    "proposito_descripcion_en": "Creates the State Agency for Medicines and Health Technologies (AGEMED) as a deconcentrated institution of the Ministry of Health, on the basis of UNIMED; it is the founding instrument of the clinical trial regulatory authority."
   }
 ]

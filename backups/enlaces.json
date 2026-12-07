@@ -22,51 +22,51 @@
   {
     "id": 9,
     "pais": "Argentina",
-    "fecha_de_relevamiento": "21/10/2025",
+    "fecha_de_relevamiento": "06/12/2026",
     "question_code": 7.2,
     "titulo": "Formulario EFCA 1 - Solicitud de Autorización del Estudio de Farmacología Clínica",
     "proposito_descripcion": "Formulario principal para la solicitud de autorización de un nuevo ensayo clínico.",
-    "enlace": "http://www.anmat.gob.ar/webanmat/formularios/formu_eclin2.asp",
+    "enlace": "https://www.argentina.gob.ar/servicio/solicitud-de-autorizacion-de-estudios-de-farmacologia-clinica",
     "peso": 3
   },
   {
     "id": 10,
     "pais": "Argentina",
-    "fecha_de_relevamiento": "21/10/2025",
+    "fecha_de_relevamiento": "06/12/2026",
     "question_code": 7.2,
     "titulo": "Formulario EFCA 2 - Solicitud de Alta/Baja de Investigador o Centro de Investigación",
     "proposito_descripcion": "Formulario utilizado para añadir o remover centros e investigadores de un estudio ya autorizado.",
-    "enlace": "https://www.anmat.gob.ar/EspecMed/Ensayos_Clinicos/Formularios/EFCA2_V1.pdf",
+    "enlace": "https://www.argentina.gob.ar/servicio/solicitud-de-evaluacion-o-notificacion-de-investigador-y-centro-y-solicitud-de-baja-alta-de",
     "peso": 3
   },
   {
     "id": 11,
     "pais": "Argentina",
-    "fecha_de_relevamiento": "21/10/2025",
+    "fecha_de_relevamiento": "06/12/2026",
     "question_code": 7.2,
     "titulo": "Formulario EFCA 3 - Solicitud de Autorización de Enmienda Sustancial al Protocolo",
     "proposito_descripcion": "Formulario para solicitar la aprobación de cambios significativos en el protocolo de un estudio en curso.",
-    "enlace": "http://www.anmat.gob.ar/webanmat/formularios/formu_eclin2.asp",
+    "enlace": "https://www.argentina.gob.ar/servicio/solicitud-de-autorizacion-de-enmienda",
     "peso": 3
   },
   {
     "id": 12,
     "pais": "Argentina",
-    "fecha_de_relevamiento": "21/10/2025",
+    "fecha_de_relevamiento": "06/12/2026",
     "question_code": 7.2,
     "titulo": "Formulario EFCA 4 - Actualización de Monografía del Producto (MPI)",
     "proposito_descripcion": "Formulario para notificar actualizaciones a la Monografía del Producto en Investigación.",
-    "enlace": "http://www.anmat.gob.ar/webanmat/formularios/formu_eclin2.asp",
+    "enlace": "https://www.argentina.gob.ar/servicio/solicitud-de-actualizacion-de-monografia-del-producto-en-investigacion",
     "peso": 3
   },
   {
     "id": 13,
     "pais": "Argentina",
-    "fecha_de_relevamiento": "21/10/2025",
+    "fecha_de_relevamiento": "06/12/2026",
     "question_code": 7.2,
     "titulo": "Formulario EFCA 5.2 - Informe periódico, final o de incumplimientos graves del Investigador y Centro de Investigación",
     "proposito_descripcion": "Formulario para la presentación de informes de seguimiento, cierre o notificación de desviaciones graves.",
-    "enlace": "http://www.anmat.gob.ar/webanmat/formularios/formu_eclin2.asp",
+    "enlace": "https://www.argentina.gob.ar/servicio/instructivo-de-presentacion-de-informes-periodicos-finales-y-de-incumplimientos-graves",
     "peso": 3
   },
   {
@@ -2780,6 +2780,66 @@
     "peso": 3
   },
   {
+    "id": 545,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto 893/2025",
+    "proposito_descripcion": "Crea la Comisión Nacional de Bioética en el Ministerio de Salud y su Consejo Federal Asesor de Ética en Investigación, a cargo de la acreditación nacional de Comités de Ética en Investigación.",
+    "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/336388/20251218",
+    "peso": 3
+  },
+  {
+    "id": 546,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución 277/2026 del Ministerio de Salud",
+    "proposito_descripcion": "Aprueba el reglamento interno de la Comisión Nacional de Bioética, crea la Unidad de Acreditación de CEI y deroga las Resoluciones 1002/2016, 2026/2016 y 1727/2018.",
+    "enlace": "https://www.boletinoficial.gob.ar/detalleAviso/primera/338481/20260218",
+    "peso": 3
+  },
+  {
+    "id": 547,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.1,
+    "titulo": "Disposición ANMAT 5461/2026",
+    "proposito_descripcion": "Aprueba la nómina vigente de aranceles de ANMAT para especialidades medicinales; el apartado F del Anexo I fija los aranceles de los trámites de estudios de farmacología clínica.",
+    "enlace": "https://www.argentina.gob.ar/normativa/nacional/norma-429363/texto",
+    "peso": 3
+  },
+  {
+    "id": 548,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.2,
+    "titulo": "Instructivo 2210-IE012 - Reunión de exposición previa a la solicitud de autorización de un EFC",
+    "proposito_descripcion": "Instructivo de ANMAT (versión 00, vigente desde 09/2026) para solicitar la reunión de exposición previa prevista en el Anexo III de la Disposición ANMAT 7516/2025.",
+    "enlace": "https://www.argentina.gob.ar/servicio/reunion-de-exposicion-previa-la-presentacion-de-la-solicitud-de-autorizacion-de-un-0",
+    "peso": 3
+  },
+  {
+    "id": 549,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.2,
+    "titulo": "Instructivo 2210-IE005 - Autorización de centro para EFC de fase 1 primera vez en humanos",
+    "proposito_descripcion": "Instructivo de ANMAT (versión 01, vigente desde 04/2026) para la autorización de centros que realizan estudios de fase 1 de primera vez en humanos.",
+    "enlace": "https://www.argentina.gob.ar/sites/default/files/instructivo_externo_2210_-ie005_-_v01solicitud_de_autorizacion_de_centro_fase_1_primera_vez_en_seres_humanos__0.pdf",
+    "peso": 3
+  },
+  {
+    "id": 550,
+    "pais": "Argentina",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.3,
+    "titulo": "Directrices sobre anticoncepción, embarazo y lactancia en EFC para el tratamiento o prevención de VIH (ANMAT)",
+    "proposito_descripcion": "Lineamientos de ANMAT para Argentina sobre anticoncepción, embarazo y lactancia en estudios de farmacología clínica de tratamiento o prevención del VIH.",
+    "enlace": "https://www.argentina.gob.ar/sites/default/files/directrices_sobre_anticoncepcion-embarazo-lactancia_en_efc_para_el_tratamiento_y_prevencion_de_vih_0.pdf",
+    "peso": 3
+  },
+  {
     "id": 55,
     "pais": "Chile",
     "fecha_de_relevamiento": "13/10/2025",
@@ -2810,6 +2870,26 @@
     "peso": 4
   },
   {
+    "id": 18,
+    "pais": "Bolivia",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.1,
+    "titulo": "Norma para Estudios Clínicos (NEC)",
+    "proposito_descripcion": "Marco normativo principal para ensayos clínicos en Bolivia",
+    "enlace": "https://www.agemed.gob.bo/archivos_agemed/ensayosclinicos/001-2021.pdf",
+    "peso": 5
+  },
+  {
+    "id": 551,
+    "pais": "Bolivia",
+    "fecha_de_relevamiento": "06/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Supremo N° 2905",
+    "proposito_descripcion": "Crea la Agencia Estatal de Medicamentos y Tecnologías en Salud (AGEMED) como institución desconcentrada del Ministerio de Salud, sobre la base de la UNIMED; es la norma de creación de la autoridad regulatoria de ensayos clínicos.",
+    "enlace": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153954",
+    "peso": 3
+  },
+  {
     "id": 340,
     "pais": "Brasil",
     "fecha_de_relevamiento": "15/01/2026",
@@ -2828,16 +2908,6 @@
     "proposito_descripcion": "Documento que detalla cómo registrarse en el sistema, pagar aranceles y presentar la documentación requerida.",
     "enlace": "https://www.argentina.gob.ar/sites/default/files/instructivo_para_solicitar_autorizacion_de_efc.pdf",
     "peso": 3
-  },
-  {
-    "id": 18,
-    "pais": "Bolivia",
-    "fecha_de_relevamiento": "12/10/2025",
-    "question_code": 7.1,
-    "titulo": "Norma para Estudios Clínicos (NEC)",
-    "proposito_descripcion": "Marco normativo principal para ensayos clínicos en Bolivia",
-    "enlace": "https://drive.google.com/file/d/1ekZAEM3-koLaVBZP226389FNNFjcWo2M/view",
-    "peso": 5
   },
   {
     "id": 58,
