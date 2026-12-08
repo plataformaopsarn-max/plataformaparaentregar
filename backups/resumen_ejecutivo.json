@@ -1,7 +1,16 @@
 [
   {
+    "pais": "Argentina",
+    "fecha_compilacion": "06/12/2026",
+    "autoridad_regulatoria": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica (ANMAT)",
+    "sitio_web_oficial": "https://www.argentina.gob.ar/anmat",
+    "domicilio": "Av. de Mayo 869, Ciudad Autónoma de Buenos Aires, C1084AAD, Argentina.",
+    "correo_contacto": "responde@anmat.gob.ar",
+    "telefonos": "0800-333-1234 (línea gratuita)."
+  },
+  {
     "pais": "Brasil",
-    "fecha_compilacion": "18/06/2026",
+    "fecha_compilacion": "07/12/2026",
     "autoridad_regulatoria": "Agência Nacional de Vigilância Sanitária (ANVISA)",
     "sitio_web_oficial": "https://www.gov.br/anvisa/pt-br",
     "domicilio": "Setor de Indústria e Abastecimento (SIA), Trecho 5 – Guará, Brasília – DF, CEP: 71205-050",
@@ -10,21 +19,12 @@
   },
   {
     "pais": "Colombia",
-    "fecha_compilacion": "18/06/2026",
+    "fecha_compilacion": "07/12/2026",
     "autoridad_regulatoria": "Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA)",
     "sitio_web_oficial": "https://www.invima.gov.co",
     "domicilio": "Carrera 10 No. 64-28, Bogotá D.C., Colombia",
     "correo_contacto": "contactenos@invima.gov.co",
     "telefonos": "Teléfono conmutador: (+57)(601) 242 50 00"
-  },
-  {
-    "pais": "Argentina",
-    "fecha_compilacion": "06/12/2026",
-    "autoridad_regulatoria": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica (ANMAT)",
-    "sitio_web_oficial": "https://www.argentina.gob.ar/anmat",
-    "domicilio": "Av. de Mayo 869, Ciudad Autónoma de Buenos Aires, C1084AAD, Argentina.",
-    "correo_contacto": "responde@anmat.gob.ar",
-    "telefonos": "0800-333-1234 (línea gratuita)."
   },
   {
     "pais": "Costa Rica",
@@ -126,6 +126,15 @@
     "telefonos": "(+595) 021 453 666"
   },
   {
+    "pais": "Chile",
+    "fecha_compilacion": "07/12/2026",
+    "autoridad_regulatoria": "Instituto de Salud Pública de Chile (ISP)",
+    "sitio_web_oficial": "https://www.ispch.cl",
+    "domicilio": "Av. Marathon 1000, Ñuñoa - Santiago",
+    "correo_contacto": "estudiosclinicos@ispch.cl",
+    "telefonos": "Mesa Central: (56) 22575 5100 - Ensayos clínicos: (56-2) 25755377 - Contacto: 2 2575 5103"
+  },
+  {
     "pais": "Jamaica",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "División de Normas y Regulación (Standards and Regulation Division, SRD)",
@@ -160,15 +169,6 @@
     "domicilio": "Ciudadela Samanes, Av. Francisco de Orellana y Av. Paseo del Parque, Bloque 5, en Guayaquil, Ecuador",
     "correo_contacto": "atencionalusuario@controlsanitario.gob.ec",
     "telefonos": "(593) 2907 074 y 04372744"
-  },
-  {
-    "pais": "Chile",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Instituto de Salud Pública de Chile (ISP)",
-    "sitio_web_oficial": "https://www.ispch.cl",
-    "domicilio": "Av. Marathon 1000, Ñuñoa - Santiago",
-    "correo_contacto": "estudiosclinicos@ispch.cl",
-    "telefonos": "Mesa Central: (56) 22575 5100 - Ensayos clínicos: (56-2) 25755377 - Contacto: 2 2575 5103"
   },
   {
     "pais": "Panamá",

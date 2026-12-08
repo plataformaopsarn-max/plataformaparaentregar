@@ -2118,5 +2118,57 @@
   {
     "id": 551,
     "proposito_descripcion_en": "Creates the State Agency for Medicines and Health Technologies (AGEMED) as a deconcentrated institution of the Ministry of Health, on the basis of UNIMED; it is the founding instrument of the clinical trial regulatory authority."
+  },
+  {
+    "id": 552,
+    "proposito_descripcion_en": "Regulates the submission of DDCM quality documentation and the rolling submission of stability and analytical validation data, under Articles 29 and 91 of RDC nº 945/2024."
+  },
+  {
+    "id": 553,
+    "proposito_descripcion_en": "Inaep Board resolution that regulates, on a transitional basis, the procedures and requirements for accrediting Research Ethics Committees (CEPs) to review high-risk protocols."
+  },
+  {
+    "id": 554,
+    "proposito_descripcion_en": "Inaep guide (version 1.0, September 2026) for assessing risks, benefits, and safeguards in human research that uses artificial intelligence."
+  },
+  {
+    "id": 555,
+    "proposito_descripcion_en": "Nonbinding Inaep guidance on applying single ethical review in multicenter research (September 2026)."
+  },
+  {
+    "id": 556,
+    "proposito_descripcion_en": "Frequently asked questions from the National Research Ethics Authority on the new research ethics system (updated October 16, 2026)."
+  },
+  {
+    "id": 557,
+    "proposito_descripcion_en": "ANVISA plan for implementing the ICH E6(R3) (Principles and Annex 1) and E8(R1) guidelines as of August 1, 2027."
+  },
+  {
+    "id": 558,
+    "proposito_descripcion_en": "Official ISP service page for authorizing the import, manufacture, or provisional use of pharmaceutical products in clinical studies, with access to online filing through SAFIS."
+  },
+  {
+    "id": 559,
+    "proposito_descripcion_en": "MINSAL Bioethics Office page with the updated list of accredited Scientific Ethics Committees."
+  },
+  {
+    "id": 560,
+    "proposito_descripcion_en": "Amends Ley N° 21.719 and postpones its entry into force to October 15, 2027; changes the composition of the Board of the Personal Data Protection Agency."
+  },
+  {
+    "id": 561,
+    "proposito_descripcion_en": "Amends Norma General Técnica N° 151 on accreditation standards for Scientific Ethics Committees (membership, annual report, and updating of internal rules)."
+  },
+  {
+    "id": 562,
+    "proposito_descripcion_en": "Approves the guide on clinical investigation of medical devices in humans and good clinical practice."
+  },
+  {
+    "id": 563,
+    "proposito_descripcion_en": "Approves the guide on authorization for the provisional use of medical devices in clinical investigations involving human subjects."
+  },
+  {
+    "id": 564,
+    "proposito_descripcion_en": "Regulates the use of human biological samples for biomedical, biotechnological, and epidemiological research, biobanks, and biomedical collections, and creates the National Biobank System."
   }
 ]

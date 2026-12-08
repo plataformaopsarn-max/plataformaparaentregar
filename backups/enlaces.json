@@ -280,16 +280,6 @@
     "peso": 3
   },
   {
-    "id": 67,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.3,
-    "titulo": "Instructivo Notificación de Desviaciones de Ensayos Clínicos.",
-    "proposito_descripcion": "Establece los requisitos y plazos (15 días hábiles a través de GICONA) para la notificación de desviaciones críticas/muy graves y mayores/graves al protocolo.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Instructivo%20Desviaciones%20de%20EC.pdf",
-    "peso": 3
-  },
-  {
     "id": 37,
     "pais": "Colombia",
     "fecha_de_relevamiento": "11/10/2025",
@@ -390,11 +380,21 @@
     "peso": 3
   },
   {
+    "id": 49,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Ley N° 20.120, sobre la investigación científica en el ser humano, su genoma, y prohíbe la clonación humana",
+    "proposito_descripcion": "Establece el marco ético y legal fundamental que rige toda investigación científica con seres humanos en el país, incluyendo el requisito de la revisión ética previa.",
+    "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=253478",
+    "peso": 4
+  },
+  {
     "id": 59,
     "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
+    "fecha_de_relevamiento": "07/12/2026",
     "question_code": 7.2,
-    "titulo": "Solicitud de autorización de importación, fabricación y uso de productos farmacéuticos para estudios clínicos.",
+    "titulo": "Solicitud de autorización de importación, fabricación y uso de productos farmacéuticos para estudios clínicos",
     "proposito_descripcion": "Trámite de autorización inicial de uso provisional del Producto en Investigación (PI) ante el ISP.",
     "enlace": "https://www.ispch.gob.cl/sites/default/files/Solicitud%20EC.pdf",
     "peso": 3
@@ -402,9 +402,9 @@
   {
     "id": 60,
     "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
+    "fecha_de_relevamiento": "07/12/2026",
     "question_code": 7.2,
-    "titulo": "Formulario: Solicitud de modificaciones a la autorización.",
+    "titulo": "Formulario: Solicitud de modificaciones a la autorización",
     "proposito_descripcion": "Documento utilizado para solicitar cambios o enmiendas al protocolo previamente autorizado por el ISP.",
     "enlace": "https://www.ispch.gob.cl/sites/default/files/Modificaciones.pdf",
     "peso": 3
@@ -412,72 +412,12 @@
   {
     "id": 61,
     "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
+    "fecha_de_relevamiento": "07/12/2026",
     "question_code": 7.2,
-    "titulo": "Formulario: Solicitud de Renovación de Autorización de Estudios Clínicos.",
+    "titulo": "Formulario: Solicitud de Renovación de Autorización de Estudios Clínicos",
     "proposito_descripcion": "Trámite requerido para extender la vigencia de la autorización del ensayo clínico.",
     "enlace": "https://www.ispch.gob.cl/wp-content/uploads/2021/07/Formulario-Solicitud-de-Renovación-Autorización-EC_06-2021.doc",
     "peso": 3
-  },
-  {
-    "id": 62,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formulario: Cierre de Centro que participa en Estudio Clínico.",
-    "proposito_descripcion": "Documenta formalmente el cierre de un centro de investigación para un estudio específico.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20Cierre%20de%20Centro%20que%20participa%20en%20Estudio%20Cl%C3%ADnico_0.doc",
-    "peso": 3
-  },
-  {
-    "id": 63,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.2,
-    "titulo": "Planilla: Información de Saldos de Productos sin utilizar de Estudios Clínicos.",
-    "proposito_descripcion": "Informa al ISP sobre los saldos remanentes de PI no utilizados al término del estudio, siendo obligatoria en caso de cierre o no renovación.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20Cierre%20de%20Centro%20que%20participa%20en%20Estudio%20Cl%C3%ADnico_0.doc",
-    "peso": 3
-  },
-  {
-    "id": 64,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formulario de Notificación EASRI Nacionales.",
-    "proposito_descripcion": "Se utiliza para la notificación de Eventos Adversos Serios Relacionados e Inesperados (EASRI) nacionales a través de GICONA.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20de%20Notificacion%20EASRI%20Nacionales.doc",
-    "peso": 3
-  },
-  {
-    "id": 65,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.3,
-    "titulo": "Instructivo al usuario para importaciones y exportaciones asociadas a Estudios Clínicos.",
-    "proposito_descripcion": "Detalla el proceso electrónico de obtención del Certificado de Destinación Aduanera (CDA) y la Autorización de Uso y Disposición (UyD) a través de GICONA, incluyendo el Período de Seguridad (máximo 15 días hábiles).",
-    "enlace": "https://www.ispch.gob.cl/wp-content/uploads/2021/01/Instructivo-al-usuario-para-importaciones-y-exportaciones-asociadas-a-Estudios-Clínicos.pdf",
-    "peso": 3
-  },
-  {
-    "id": 66,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.3,
-    "titulo": "Instructivo de Notificación de Eventos Adversos Serios Relacionados e Inesperados (EASRI), Reacciones Adversas al Medicamento Serias e Inesperadas (RAMSI) y de Reportes Periódicos de Seguridad (DSUR) en Ensayos Clínicos.",
-    "proposito_descripcion": "Establece los plazos de reporte de seguridad (7 y 15 días corridos) y los canales de notificación (GICONA o correo electrónico) para EASRI, RAMSI y DSUR.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Instructivo%20Notificaci%C3%B3n%20de%20EASRI,%20RAMSI%20%20y%20DSUR.pdf",
-    "peso": 3
-  },
-  {
-    "id": 49,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.1,
-    "titulo": "Ley N° 20.120, sobre la investigación científica en el ser humano, su genoma, y prohíbe la clonación humana.",
-    "proposito_descripcion": "Establece el marco ético y legal fundamental que rige toda investigación científica con seres humanos en el país, incluyendo el requisito de la revisión ética previa.",
-    "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=253478",
-    "peso": 4
   },
   {
     "id": 458,
@@ -2892,11 +2832,11 @@
   {
     "id": 340,
     "pais": "Brasil",
-    "fecha_de_relevamiento": "15/01/2026",
+    "fecha_de_relevamiento": "07/12/2026",
     "question_code": 7.3,
     "titulo": "Documento de Preguntas y Respuestas – RDC nº 945/2024 e IN nº 338/2024: Directrices y Procedimientos para la Realización de Ensayos Clínicos con Fines de Registro.",
     "proposito_descripcion": "Aclara las dudas más frecuentes sobre investigación clínica de medicamentos y productos biológicos, orientando el cumplimiento de la RDC nº 945/2024 y la IN nº 338/2024, sin crear nuevas obligaciones regulatorias.",
-    "enlace": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/pesquisaclinica/publicacoes/perguntas-e-respostas/perguntas-e-respostas-rdc-945_in-338-ed-3-26-12-2025/view",
+    "enlace": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/pesquisaclinica/publicacoes/perguntas-e-respostas",
     "peso": 3
   },
   {
@@ -2907,6 +2847,66 @@
     "titulo": "Instructivo para la Solicitud de Autorización de un Estudio de Farmacología Clínica",
     "proposito_descripcion": "Documento que detalla cómo registrarse en el sistema, pagar aranceles y presentar la documentación requerida.",
     "enlace": "https://www.argentina.gob.ar/sites/default/files/instructivo_para_solicitar_autorizacion_de_efc.pdf",
+    "peso": 3
+  },
+  {
+    "id": 552,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Instrução Normativa - IN nº 457, de 9 de julho de 2026",
+    "proposito_descripcion": "Reglamenta la presentación de la documentación de calidad del DDCM y la presentación continua de datos de estabilidad y validación analítica, conforme a los artículos 29 y 91 de la RDC nº 945/2024.",
+    "enlace": "https://www.in.gov.br/web/dou/-/instrucao-normativa-anvisa-n-457-de-9-de-julho-de-2026-718420200",
+    "peso": 3
+  },
+  {
+    "id": 553,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolução RCI nº 2, de 8 de maio de 2026",
+    "proposito_descripcion": "Resolución del Colegiado de la Inaep que regula, con carácter transitorio, los procedimientos y requisitos para acreditar Comités de Ética en Investigación (CEP) que analicen protocolos de riesgo elevado.",
+    "enlace": "https://in.gov.br/web/dou/-/resolucao-rci-n-2-de-8-de-maio-de-2026-704409318",
+    "peso": 3
+  },
+  {
+    "id": 554,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Guia de Uso Ético de Inteligência Artificial em Pesquisa com Seres Humanos (Inaep)",
+    "proposito_descripcion": "Guía de la Inaep (versión 1.0, septiembre de 2026) para evaluar riesgos, beneficios y medidas de protección en investigaciones con seres humanos que usan inteligencia artificial.",
+    "enlace": "https://www.gov.br/saude/pt-br/composicao/orgaos-colegiados/inaep/publicacoes/guia-de-uso-etico-de-inteligencia-artificial-em-pesquisa-com-seres-humanos.pdf/",
+    "peso": 3
+  },
+  {
+    "id": 555,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Informe Técnico Inaep - Análise Ética Única em Pesquisas Multicêntricas (versão 1.1)",
+    "proposito_descripcion": "Guía orientativa y no vinculante de la Inaep sobre la aplicación del dictamen ético único en investigaciones multicéntricas (septiembre de 2026).",
+    "enlace": "https://www.gov.br/saude/pt-br/composicao/orgaos-colegiados/inaep/informes/informe-tecnico-analise-etica-unica-em-pesquisas-multicentricas.pdf",
+    "peso": 3
+  },
+  {
+    "id": 556,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Perguntas Frequentes (FAQ) - Inaep",
+    "proposito_descripcion": "Preguntas frecuentes de la Instância Nacional de Ética em Pesquisa sobre el nuevo sistema de ética en investigación (actualizadas al 16 de octubre de 2026).",
+    "enlace": "https://www.gov.br/saude/pt-br/composicao/orgaos-colegiados/inaep/faq/faq",
+    "peso": 3
+  },
+  {
+    "id": 557,
+    "pais": "Brasil",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Nota Técnica nº 74/2026/SEI/COPEC/DIRE2/ANVISA",
+    "proposito_descripcion": "Plan de ANVISA para implementar las guías ICH E6(R3) (Principios y Anexo 1) y E8(R1) a partir del 1 de agosto de 2027.",
+    "enlace": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/pesquisaclinica/inspecao-boas-praticas-clinicas/guias-e-manuais/nt_74_2026_plano-internalizacao-e8-e-e6.pdf/@@display-file/file",
     "peso": 3
   },
   {
@@ -2948,6 +2948,46 @@
     "proposito_descripcion": "Establece las normas éticas del sistema CEP/CONEP, que permanecen parcialmente vigentes durante el período de transición al nuevo sistema.",
     "enlace": "https://www.gov.br/conselho-nacional-de-saude/pt-br/atos-normativos/resolucoes/2012/resolucao-no-466.pdf/view",
     "peso": 4
+  },
+  {
+    "id": 558,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.2,
+    "titulo": "Prestación ISP 4111035 - Autorización de importación, fabricación o uso provisional de producto farmacéutico para estudios clínicos",
+    "proposito_descripcion": "Ficha oficial del trámite ante el ISP para autorizar la importación, fabricación o uso provisional de productos farmacéuticos en estudios clínicos, con acceso al trámite en línea por SAFIS.",
+    "enlace": "https://www.ispch.gob.cl/prestacion/4111035/",
+    "peso": 3
+  },
+  {
+    "id": 559,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Listado de CEC acreditados (Oficina de Bioética, MINSAL)",
+    "proposito_descripcion": "Página de la Oficina de Bioética del MINSAL con el listado actualizado de Comités Ético Científicos acreditados.",
+    "enlace": "https://bioetica.minsal.cl/cec/",
+    "peso": 3
+  },
+  {
+    "id": 560,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Ley N° 21.855",
+    "proposito_descripcion": "Modifica la Ley N° 21.719 y posterga su entrada en vigencia al 15 de octubre de 2027; modifica la composición del Consejo Directivo de la Agencia de Protección de Datos Personales.",
+    "enlace": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+    "peso": 3
+  },
+  {
+    "id": 561,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución Exenta N° 895, de 2026, del Ministerio de Salud",
+    "proposito_descripcion": "Modifica la Norma General Técnica N° 151 sobre estándares de acreditación de los Comités Ético Científicos (composición, memoria anual y actualización de reglamentos internos).",
+    "enlace": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/26/44534/01/2858369.pdf",
+    "peso": 3
   },
   {
     "id": 383,
@@ -3017,6 +3057,26 @@
     "titulo": "Circular RC N° 005 (23/05/2025)",
     "proposito_descripcion": "Informa que a partir del 09/06/2025, las solicitudes de Registro Sanitario de productos farmacéuticos nacionales en Venezuela deben realizarse exclusivamente a través del sistema SIVERC versión 2.0.",
     "enlace": "https://inhrr.gob.ve/wp-content/uploads/2025/05/CIRCULAR-N%C2%B0-RC005.pdf",
+    "peso": 3
+  },
+  {
+    "id": 562,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Resolución Exenta N° 2.050, de 2026, del ISP",
+    "proposito_descripcion": "Aprueba la «Guía de investigación clínica de dispositivos médicos en humanos. Buenas prácticas clínicas».",
+    "enlace": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/07/44443/01/2802987.pdf",
+    "peso": 3
+  },
+  {
+    "id": 563,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Resolución Exenta N° 5.435, de 2026, del ISP",
+    "proposito_descripcion": "Aprueba la «Guía de autorización de uso provisional de dispositivos médicos en investigaciones clínicas en seres humanos».",
+    "enlace": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/18/44602/01/2901594.pdf",
     "peso": 3
   },
   {
@@ -3090,6 +3150,36 @@
     "peso": 3
   },
   {
+    "id": 62,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formulario: Cierre de Centro que participa en Estudio Clínico",
+    "proposito_descripcion": "Documenta formalmente el cierre de un centro de investigación para un estudio específico.",
+    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20Cierre%20de%20Centro%20que%20participa%20en%20Estudio%20Cl%C3%ADnico_0.doc",
+    "peso": 3
+  },
+  {
+    "id": 63,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.2,
+    "titulo": "Planilla: Información de Saldos de Productos sin utilizar de Estudios Clínicos",
+    "proposito_descripcion": "Informa al ISP sobre los saldos remanentes de PI no utilizados al término del estudio, siendo obligatoria en caso de cierre o no renovación.",
+    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20Cierre%20de%20Centro%20que%20participa%20en%20Estudio%20Cl%C3%ADnico_0.doc",
+    "peso": 3
+  },
+  {
+    "id": 64,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formulario de Notificación EASRI Nacionales",
+    "proposito_descripcion": "Se utiliza para la notificación de Eventos Adversos Serios Relacionados e Inesperados (EASRI) nacionales a través de GICONA.",
+    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20de%20Notificacion%20EASRI%20Nacionales.doc",
+    "peso": 3
+  },
+  {
     "id": 391,
     "pais": "Panamá",
     "fecha_de_relevamiento": "9/3/2026",
@@ -3130,6 +3220,26 @@
     "peso": 3
   },
   {
+    "id": 65,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo al usuario para importaciones y exportaciones asociadas a Estudios Clínicos",
+    "proposito_descripcion": "Detalla el proceso electrónico de obtención del Certificado de Destinación Aduanera (CDA) y la Autorización de Uso y Disposición (UyD) a través de GICONA, incluyendo el Período de Seguridad (máximo 15 días hábiles).",
+    "enlace": "https://www.ispch.gob.cl/wp-content/uploads/2021/01/Instructivo-al-usuario-para-importaciones-y-exportaciones-asociadas-a-Estudios-Clínicos.pdf",
+    "peso": 3
+  },
+  {
+    "id": 66,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo de Notificación de Eventos Adversos Serios Relacionados e Inesperados (EASRI), Reacciones Adversas al Medicamento Serias e Inesperadas (RAMSI) y de Reportes Periódicos de Seguridad (DSUR) en Ensayos Clínicos",
+    "proposito_descripcion": "Establece los plazos de reporte de seguridad (7 y 15 días corridos) y los canales de notificación (GICONA o correo electrónico) para EASRI, RAMSI y DSUR.",
+    "enlace": "https://www.ispch.gob.cl/sites/default/files/Instructivo%20Notificaci%C3%B3n%20de%20EASRI,%20RAMSI%20%20y%20DSUR.pdf",
+    "peso": 3
+  },
+  {
     "id": 398,
     "pais": "México",
     "fecha_de_relevamiento": "9/3/2026",
@@ -3137,6 +3247,16 @@
     "titulo": "Guía de Farmacovigilancia para la Elaboración del Reporte Periódico de Seguridad (G-PharmPerSafRpt)",
     "proposito_descripcion": "Establece los criterios y la estructura que los titulares de registros sanitarios deben seguir para informar sobre la seguridad de sus productos.",
     "enlace": "https://www.gob.mx/cms/uploads/attachment/file/1001486/Guia_RPS_2025.pdf",
+    "peso": 3
+  },
+  {
+    "id": 67,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo Notificación de Desviaciones de Ensayos Clínicos",
+    "proposito_descripcion": "Establece los requisitos y plazos (15 días hábiles a través de GICONA) para la notificación de desviaciones críticas/muy graves y mayores/graves al protocolo.",
+    "enlace": "https://www.ispch.gob.cl/sites/default/files/Instructivo%20Desviaciones%20de%20EC.pdf",
     "peso": 3
   },
   {
@@ -3178,6 +3298,16 @@
     "proposito_descripcion": "Establece la competencia, atribuciones y estructura orgánica de la dirección nacional de vigilancia sanitaria\n",
     "enlace": "https://dinavisa.gov.py/wp-content/uploads/2023/09/LEY-N-6788-2021.pdf",
     "peso": 4
+  },
+  {
+    "id": 564,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Ley 2287 de 2023",
+    "proposito_descripcion": "Regula el uso de muestras biológicas humanas con fines de investigación biomédica, biotecnológica y epidemiológica, los biobancos y las colecciones biomédicas, y crea el Sistema Nacional de Biobancos.",
+    "enlace": "https://www.minsalud.gov.co/Normatividad_Nuevo/Ley%202287%20de%202023.pdf",
+    "peso": 3
   },
   {
     "id": 402,
@@ -3600,16 +3730,6 @@
     "peso": 3
   },
   {
-    "id": 50,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.1,
-    "titulo": "Decreto Supremo N° 114, de 2010, del Ministerio de Salud.",
-    "proposito_descripcion": "Reglamento de la Ley N° 20.120, detallando la organización y atribuciones de los Comités Ético Científicos (CEC) y las responsabilidades de los patrocinadores.",
-    "enlace": "https://www.ispch.cl/sites/default/files/normativa_anamed/medicamentos/Decreto%20Supremo%20114.pdf",
-    "peso": 4
-  },
-  {
     "id": 51,
     "pais": "Chile",
     "fecha_de_relevamiento": "13/10/2025",
@@ -3618,16 +3738,6 @@
     "proposito_descripcion": "Modifica decreto n° 114, de 2010, que aprueba reglamento de la ley n° 20.120, sobre la investigación científica en el ser humano, su genoma y prohíbe la clonación humana)",
     "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=1048008",
     "peso": 3
-  },
-  {
-    "id": 52,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "13/10/2025",
-    "question_code": 7.1,
-    "titulo": "Decreto Supremo N° 3, de 2011, del Ministerio de Salud.",
-    "proposito_descripcion": "Aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, regulando específicamente la autorización para el uso provisional de productos farmacéuticos con fines de investigación científica o ensayo clínico (PI).",
-    "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=1026879",
-    "peso": 4
   },
   {
     "id": 439,
@@ -3668,6 +3778,26 @@
     "proposito_descripcion": "Establece las \"Pautas Éticas y Operativas para la Evaluación Ética Acelerada\" de investigaciones con seres humanos en contextos de emergencia sanitaria, como la pandemia de COVID-19.",
     "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/335000-339999/337359/norma.htm",
     "peso": 2
+  },
+  {
+    "id": 50,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Supremo N° 114, de 2010, del Ministerio de Salud",
+    "proposito_descripcion": "Reglamento de la Ley N° 20.120, detallando la organización y atribuciones de los Comités Ético Científicos (CEC) y las responsabilidades de los patrocinadores.",
+    "enlace": "https://www.ispch.cl/sites/default/files/normativa_anamed/medicamentos/Decreto%20Supremo%20114.pdf",
+    "peso": 4
+  },
+  {
+    "id": 52,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "07/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Supremo N° 3, de 2010, del Ministerio de Salud",
+    "proposito_descripcion": "Aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, regulando específicamente la autorización para el uso provisional de productos farmacéuticos con fines de investigación científica o ensayo clínico (PI).",
+    "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=1026879",
+    "peso": 4
   },
   {
     "id": 74,
