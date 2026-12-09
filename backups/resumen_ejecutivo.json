@@ -27,15 +27,6 @@
     "telefonos": "Teléfono conmutador: (+57)(601) 242 50 00"
   },
   {
-    "pais": "Costa Rica",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Consejo Nacional de Investigación en Salud (CONIS)",
-    "sitio_web_oficial": "https://conis.ministeriodesalud.go.cr/",
-    "domicilio": "Ministerio de Salud; Edificio Norte; 1er. Piso; Calle 16, avenidas 6 y 8; San José, Costa Rica",
-    "correo_contacto": "conis@misalud.go.cr",
-    "telefonos": "(506) 4003-5425; (506) 4003-5113; (506) 2257-7821 Ext. 119; (506) 2257-7821 Ext. 122"
-  },
-  {
     "pais": "El Salvador",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Superintendencia de Regulación Sanitaria (SRS)",
@@ -108,6 +99,15 @@
     "telefonos": "(CONABIOS): 809-262-2216; Flota Administrativa: 829-745-8301. (DIGEMAPS): (809) 541-3121"
   },
   {
+    "pais": "Costa Rica",
+    "fecha_compilacion": "09/12/2026",
+    "autoridad_regulatoria": "Consejo Nacional de Investigación en Salud (CONIS)",
+    "sitio_web_oficial": "https://conis.ministeriodesalud.go.cr/",
+    "domicilio": "Ministerio de Salud; Edificio Norte; 1er. Piso; Calle 16, avenidas 6 y 8; San José, Costa Rica",
+    "correo_contacto": "conis@misalud.go.cr",
+    "telefonos": "(506) 4003-5425; (506) 4003-5113; (506) 2257-7821 Ext. 119; (506) 2257-7821 Ext. 122"
+  },
+  {
     "pais": "Perú",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Instituto Nacional de Salud (INS)",
@@ -153,15 +153,6 @@
     "telefonos": "(+58 212) 219.16.08."
   },
   {
-    "pais": "Cuba",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Centro para el Control Estatal de Medicamentos, Equipos y Dispositivos Médicos (CECMED)",
-    "sitio_web_oficial": "https://www.cecmed.cu",
-    "domicilio": "Calle 5ta A #6020 e/ 60 y 62, Miramar, Playa, La Habana, Cuba. CP 11300",
-    "correo_contacto": "cecmed@cecmed.cu",
-    "telefonos": "+53 7 216 4100, +53 7 216 4153, +53 7 216 4143"
-  },
-  {
     "pais": "Ecuador",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA)",
@@ -169,6 +160,15 @@
     "domicilio": "Ciudadela Samanes, Av. Francisco de Orellana y Av. Paseo del Parque, Bloque 5, en Guayaquil, Ecuador",
     "correo_contacto": "atencionalusuario@controlsanitario.gob.ec",
     "telefonos": "(593) 2907 074 y 04372744"
+  },
+  {
+    "pais": "Cuba",
+    "fecha_compilacion": "09/12/2026",
+    "autoridad_regulatoria": "Centro para el Control Estatal de Medicamentos, Equipos y Dispositivos Médicos (CECMED)",
+    "sitio_web_oficial": "https://www.cecmed.cu",
+    "domicilio": "Calle 5ta A #6020 e/ 60 y 62, Miramar, Playa, La Habana, Cuba. CP 11300",
+    "correo_contacto": "cecmed@cecmed.cu",
+    "telefonos": "+53 7 216 4100, +53 7 216 4153, +53 7 216 4143"
   },
   {
     "pais": "Panamá",

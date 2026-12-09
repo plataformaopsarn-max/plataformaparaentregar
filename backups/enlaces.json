@@ -170,13 +170,23 @@
     "peso": 4
   },
   {
-    "id": 32,
+    "id": 40,
     "pais": "Colombia",
-    "fecha_de_relevamiento": "11/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formato de presentación y evaluación de protocolos de investigación por parte del Comité de ética (ASS-RSA-FM055)",
-    "proposito_descripcion": "Diligenciamiento y evaluación de protocolos por parte del Comité de Ética en Investigación (CEI) antes del sometimiento al INVIMA",
-    "enlace": "https://www.invima.gov.co/sites/default/files/medicamentos-productos-biologicos/ASS-RSA-GU030_0.pdf",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.3,
+    "titulo": "Guía para la presentación de protocolos de investigación (ASS-RSA-GU030)",
+    "proposito_descripcion": "Lineamientos para la presentación de la documentación soporte para la evaluación de protocolos de investigación clínica Fase I a IV intervencional",
+    "enlace": "https://www.invima.gov.co/biblioteca/download/144048",
+    "peso": 3
+  },
+  {
+    "id": 41,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.3,
+    "titulo": "Guía para la evaluación y seguimiento de protocolos de investigación (ASS-RSA-GU039)",
+    "proposito_descripcion": "Lineamientos de evaluación, seguimiento y finalización de protocolos de investigación, incluyendo estudios Fase IV observacionales",
+    "enlace": "https://www.invima.gov.co/biblioteca/download/144047",
     "peso": 3
   },
   {
@@ -210,16 +220,6 @@
     "peso": 3
   },
   {
-    "id": 38,
-    "pais": "Colombia",
-    "fecha_de_relevamiento": "11/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formato para la presentación de enmiendas, nuevos centros, nuevos investigadores y consentimientos informados de protocolos de investigación (ASS-RSA-FM047)",
-    "proposito_descripcion": "Presentación de enmiendas, nuevos centros/investigadores y cambios en consentimientos informados",
-    "enlace": "https://www.invima.gov.co/sites/default/files/medicamentos-y-productos-biologicos/tecnico-medicamentos/CERTIFICACIONES-FORMATOS/ASS-AYC-FM047.pdf",
-    "peso": 3
-  },
-  {
     "id": 39,
     "pais": "Colombia",
     "fecha_de_relevamiento": "11/10/2025",
@@ -227,26 +227,6 @@
     "titulo": "Formato Informe Anual de Protocolos de Investigación (ASS-RSA-FM063)",
     "proposito_descripcion": "Presentación de informe anual de seguimiento de protocolos de investigación",
     "enlace": "https://www.invima.gov.co/sites/default/files/medicamentos-y-productos-biologicos/investigacion-clinica/Formato%20Informe%20Anual.xls",
-    "peso": 3
-  },
-  {
-    "id": 40,
-    "pais": "Colombia",
-    "fecha_de_relevamiento": "11/10/2025",
-    "question_code": 7.3,
-    "titulo": "Guía para la presentación de protocolos de investigación (ASS-RSA-GU030)",
-    "proposito_descripcion": "Lineamientos para la presentación de la documentación soporte para la evaluación de protocolos de investigación clínica Fase I a IV intervencional",
-    "enlace": "https://www.invima.gov.co/sites/default/files/medicamentos-productos-biologicos/ASS-RSA-GU030_0.pdf",
-    "peso": 3
-  },
-  {
-    "id": 41,
-    "pais": "Colombia",
-    "fecha_de_relevamiento": "11/10/2025",
-    "question_code": 7.3,
-    "titulo": "Guía para la evaluación y seguimiento de protocolos de investigación (ASS-RSA-GU039)",
-    "proposito_descripcion": "Lineamientos de evaluación, seguimiento y finalización de protocolos de investigación, incluyendo estudios Fase IV observacionales",
-    "enlace": "https://www.invima.gov.co/sites/default/files/medicamentos-productos-biologicos/ASS-RSA-GU039_0.pdf",
     "peso": 3
   },
   {
@@ -700,16 +680,6 @@
     "peso": 3
   },
   {
-    "id": 100,
-    "pais": "Costa Rica",
-    "fecha_de_relevamiento": "15/10/2025",
-    "question_code": 7.2,
-    "titulo": "Hoja de cotejo de requisitos de registro (CONIS-FORM-34.1)",
-    "proposito_descripcion": "Lista de verificación para documentación de registro de protocolos",
-    "enlace": "https://forms.ulatina.ac.cr/investigacion/documentos/conis_form_34_1_hoja_cot_requi_reg_est_biom.doc",
-    "peso": 3
-  },
-  {
     "id": 105,
     "pais": "Costa Rica",
     "fecha_de_relevamiento": "15/10/2025",
@@ -788,6 +758,16 @@
     "proposito_descripcion": "Marco legal fundamental para la protección de participantes y regulación general",
     "enlace": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=77070",
     "peso": 5
+  },
+  {
+    "id": 100,
+    "pais": "Costa Rica",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.2,
+    "titulo": "Hoja de cotejo de requisitos de registro (CONIS-FORM-34.1)",
+    "proposito_descripcion": "Lista de verificación para documentación de registro de protocolos",
+    "enlace": "https://conis.ministeriodesalud.go.cr/gestores_en_salud/conis/requisitos/guia_requisitos_machote_para_registro_investigaciones.doc",
+    "peso": 3
   },
   {
     "id": 92,
@@ -3010,16 +2990,6 @@
     "peso": 3
   },
   {
-    "id": 33,
-    "pais": "Colombia",
-    "fecha_de_relevamiento": "11/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formato lista de verificación para la recepción de documentos relacionados con protocolos de investigación (ASS-RSA-FM046)",
-    "proposito_descripcion": "Lista de chequeo para la recepcón de la documentación soporte para el sometimiento del protocolo",
-    "enlace": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_ensayos_clinicos/ASS-RSA-GU030_0.pdf",
-    "peso": 3
-  },
-  {
     "id": 376,
     "pais": "Venezuela",
     "fecha_de_relevamiento": "9/3/2026",
@@ -3077,6 +3047,16 @@
     "titulo": "Resolución Exenta N° 5.435, de 2026, del ISP",
     "proposito_descripcion": "Aprueba la «Guía de autorización de uso provisional de dispositivos médicos en investigaciones clínicas en seres humanos».",
     "enlace": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/18/44602/01/2901594.pdf",
+    "peso": 3
+  },
+  {
+    "id": 33,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formato lista de verificación para la recepción de documentos relacionados con protocolos de investigación (ASS-RSA-FM046)",
+    "proposito_descripcion": "Lista de chequeo para la recepcón de la documentación soporte para el sometimiento del protocolo",
+    "enlace": "https://www.invima.gov.co/tramites-y-servicios/requisitos-tramites",
     "peso": 3
   },
   {
@@ -3470,6 +3450,26 @@
     "peso": 3
   },
   {
+    "id": 32,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formato de presentación y evaluación de protocolos de investigación por parte del Comité de ética (ASS-RSA-FM055)",
+    "proposito_descripcion": "Diligenciamiento y evaluación de protocolos por parte del Comité de Ética en Investigación (CEI) antes del sometimiento al INVIMA",
+    "enlace": "https://www.invima.gov.co/invima_website/static/attachments/medicamentos_ensayos_clinicos/FM055-version-final-publicada_0.doc",
+    "peso": 3
+  },
+  {
+    "id": 38,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formato para la presentación de enmiendas, nuevos centros, nuevos investigadores y consentimientos informados de protocolos de investigación (ASS-RSA-FM047)",
+    "proposito_descripcion": "Presentación de enmiendas, nuevos centros/investigadores y cambios en consentimientos informados",
+    "enlace": "https://www.invima.gov.co/tramites-y-servicios/requisitos-tramites",
+    "peso": 3
+  },
+  {
     "id": 421,
     "pais": "Ecuador",
     "fecha_de_relevamiento": "abril 2026",
@@ -3487,6 +3487,26 @@
     "titulo": "Guía Técnica del ISP — Lineamientos y Orientación para la realización de Estudios Clínicos con Productos Biológicos",
     "proposito_descripcion": "Guía oficial del ISP que establece lineamientos para el diseño, ejecución y reporte de ensayos clínicos con productos biológicos, incluidas las vacunas y biosimilares.",
     "enlace": "https://www.ispch.cl/anamed/guias-tecnicas-e-instructivos/",
+    "peso": 3
+  },
+  {
+    "id": 565,
+    "pais": "Costa Rica",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.1,
+    "titulo": "Reglamento de Autorización y Funcionamiento de Biobancos Humanos y Bases de Datos Asociadas con Fines de Investigación Biomédica (Decreto Ejecutivo N° 44424-S)",
+    "proposito_descripcion": "Regula la autorización por el Ministerio de Salud y el funcionamiento de biobancos humanos y bases de datos asociadas con fines de investigación biomédica, incluido el registro ante el CONIS y el consentimiento específico o amplio. Publicado en el Alcance N° 78 a La Gaceta N° 73 del 25 de abril de 2024.",
+    "enlace": "https://www.imprentanacional.go.cr/pub/2024/04/25/ALCA78_25_04_2024.pdf",
+    "peso": 3
+  },
+  {
+    "id": 566,
+    "pais": "Costa Rica",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.1,
+    "titulo": "Norma para la Habilitación de Biobancos Humanos con Fines de Investigación (Decreto Ejecutivo N° 44026-S)",
+    "proposito_descripcion": "Oficializa los requisitos técnicos de habilitación de biobancos humanos con fines de investigación: personal, áreas físicas, sistemas de información y planes de seguridad. Publicado en el Alcance N° 118 a La Gaceta N° 112 del 22 de junio de 2023.",
+    "enlace": "https://www.imprentanacional.go.cr/pub/2023/06/22/ALCA118_22_06_2023.pdf",
     "peso": 3
   },
   {
@@ -3547,6 +3567,16 @@
     "titulo": "Sitio Web Oficial de la Direction de la Pharmacie, du Médicament et de la Médecine Traditionnelle (DPM/MT)",
     "proposito_descripcion": "Punto de contacto oficial y fuente de información de la autoridad reguladora de medicamentos. Contiene alertas sanitarias, listas de medicamentos y laboratorios autorizados, y documentos útiles.",
     "enlace": "https://mspp.gouv.ht/newsite/_direction/pageService.php?IDDir=29",
+    "peso": 3
+  },
+  {
+    "id": 567,
+    "pais": "Cuba",
+    "fecha_de_relevamiento": "09/12/2026",
+    "question_code": 7.1,
+    "titulo": "Ley 149/2022 (De Protección de Datos Personales)",
+    "proposito_descripcion": "Regula la protección de datos personales. Clasifica como sensibles los datos de salud y genéticos, exige consentimiento expreso para su tratamiento y regula la disociación y la transferencia internacional de datos médicos. Gaceta Oficial N° 90 Ordinaria de 25 de agosto de 2022.",
+    "enlace": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o90_0.pdf",
     "peso": 3
   },
   {
@@ -3628,6 +3658,16 @@
     "proposito_descripcion": "Sitio web con información de interés para las investigaciones alcanzadas por el COFEPRIS",
     "enlace": "https://www.gob.mx/cofepris/acciones-y-programas/ensayos-clinicos-protocolos-de-investigacion-en-seres-humanos-397098",
     "peso": 3
+  },
+  {
+    "id": 321,
+    "pais": "Cuba",
+    "fecha_de_relevamiento": "5/11/2025",
+    "question_code": 7.1,
+    "titulo": "Resolución CECMED No. 86/2024 -Regulación M 122-24",
+    "proposito_descripcion": "Ingredientes farmacéuticos activos que requieren estudios comparativos in vivo de biodisponibilidad para demostrar equivalencia terapéutica, en su Edición 2. \n",
+    "enlace": "https://www.cecmed.cu/sites/default/files/adjuntos/Reglamentacion/Res.No_.86.%20Regulacion%20M%20122-24%20.IFAs_.pdf",
+    "peso": 2
   },
   {
     "id": 209,
@@ -4618,16 +4658,6 @@
     "proposito_descripcion": "Información Pública que debe suministrar el CECMED. Particularidades del Resumen de las Características de un Producto con Comercialización Autorizada.",
     "enlace": "https://www.cecmed.cu/reglamentacion/aprobadas/resolucion-cecmed-84",
     "peso": 1
-  },
-  {
-    "id": 321,
-    "pais": "Cuba",
-    "fecha_de_relevamiento": "5/11/2025",
-    "question_code": 7.1,
-    "titulo": "Resolución CECMED No. 86/2024 -Regulación M 122-24\n",
-    "proposito_descripcion": "Ingredientes farmacéuticos activos que requieren estudios comparativos in vivo de biodisponibilidad para demostrar equivalencia terapéutica, en su Edición 2. \n",
-    "enlace": "https://www.cecmed.cu/sites/default/files/adjuntos/Reglamentacion/Res.No_.86.%20Regulacion%20M%20122-24%20.IFAs_.pdf",
-    "peso": 2
   },
   {
     "id": 322,
