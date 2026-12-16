@@ -110,6 +110,26 @@
     "peso": 3
   },
   {
+    "id": 570,
+    "pais": "El Salvador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Guía de Inspecciones para la Evaluación de Buenas Prácticas Clínicas",
+    "proposito_descripcion": "Guía de la SRS para las inspecciones de Buenas Prácticas Clínicas en centros de investigación, patrocinadores, organizaciones de investigación por contrato y comités de ética. Octubre de 2025.",
+    "enlace": "https://www.srs.gob.sv/wp-content/uploads/2025/10/05.02.02.GUI_.20251016.01-Guia-de-Inspecciones-para-la-Evaluacion-de-Buenas-Practicas-Clinicas-.pdf",
+    "peso": 3
+  },
+  {
+    "id": 571,
+    "pais": "El Salvador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Tarifario de la Superintendencia de Regulación Sanitaria",
+    "proposito_descripcion": "Tarifario oficial de los servicios de la SRS. El numeral 10.1 fija el arancel por la evaluación de proyectos de investigación de ensayos clínicos.",
+    "enlace": "https://www.srs.gob.sv/wp-content/uploads/2025/10/tarifario-SRS.pdf",
+    "peso": 3
+  },
+  {
     "id": 22,
     "pais": "Bolivia",
     "fecha_de_relevamiento": "12/10/2025",
@@ -397,6 +417,26 @@
     "titulo": "Formulario: Solicitud de Renovación de Autorización de Estudios Clínicos",
     "proposito_descripcion": "Trámite requerido para extender la vigencia de la autorización del ensayo clínico.",
     "enlace": "https://www.ispch.gob.cl/wp-content/uploads/2021/07/Formulario-Solicitud-de-Renovación-Autorización-EC_06-2021.doc",
+    "peso": 3
+  },
+  {
+    "id": 572,
+    "pais": "Guatemala",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Listado de Comités de Ética en Investigación, CRO y SMO (DRCPFA)",
+    "proposito_descripcion": "Listado público del DRCPFA con los Comités de Ética en Investigación acreditados y las organizaciones de investigación por contrato (CRO) y de manejo de sitio (SMO) registradas.",
+    "enlace": "https://medicamentos.mspas.gob.gt/index.php/consultas/comites-de-etica-en-investigacion",
+    "peso": 3
+  },
+  {
+    "id": 573,
+    "pais": "Guatemala",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Listado de Protocolos de Ensayos Clínicos (DRCPFA)",
+    "proposito_descripcion": "Registro público del DRCPFA con el listado de protocolos de ensayos clínicos autorizados en Guatemala.",
+    "enlace": "https://medicamentos.mspas.gob.gt/index.php/consultas/protocolo",
     "peso": 3
   },
   {
@@ -900,16 +940,6 @@
     "peso": 2
   },
   {
-    "id": 127,
-    "pais": "Ecuador",
-    "fecha_de_relevamiento": "12/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formulario de Solicitud de Aprobación de Ensayo Clínico",
-    "proposito_descripcion": "Formulario oficial dirigido al Director Ejecutivo de ARCSA para solicitar la aprobación de un ensayo clínico.",
-    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2018/03/IE-B.3.3.1-EC-04_aprobacion_EC.V2.pdf",
-    "peso": 3
-  },
-  {
     "id": 128,
     "pais": "Ecuador",
     "fecha_de_relevamiento": "12/10/2025",
@@ -998,16 +1028,6 @@
     "proposito_descripcion": "Normativa que dispone la creación de la ANMAT",
     "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/5000-9999/9909/texact.htm",
     "peso": 1
-  },
-  {
-    "id": 134,
-    "pais": "Ecuador",
-    "fecha_de_relevamiento": "12/10/2025",
-    "question_code": 7.3,
-    "titulo": "Instructivo Externo - Procedimiento para la Aprobación de Ensayos Clínicos",
-    "proposito_descripcion": "Describe de forma detallada el procedimiento para la aprobación de ensayos clínicos en Ecuador por parte de ARCSA.",
-    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2018/03/IE-B.3.3.1-EC-04_aprobacion_EC.V2.pdf",
-    "peso": 3
   },
   {
     "id": 135,
@@ -3242,9 +3262,9 @@
   {
     "id": 414,
     "pais": "El Salvador",
-    "fecha_de_relevamiento": "13/03/2026",
+    "fecha_de_relevamiento": "15/12/2026",
     "question_code": 7.3,
-    "titulo": "https://www.srs.gob.sv/?wpdmpro=enlaces-para-documentos-de-interes-para-investigadores-y-participantes-de-ensayos-clinicos",
+    "titulo": "Enlaces para documentos de interés para investigadores y participantes de Ensayos Clínicos",
     "proposito_descripcion": "Detalle de enlaces de interés (documentos internacionales de aplicación)",
     "enlace": "https://www.srs.gob.sv/?wpdmpro=enlaces-para-documentos-de-interes-para-investigadores-y-participantes-de-ensayos-clinicos",
     "peso": 3
@@ -3440,16 +3460,6 @@
     "peso": 3
   },
   {
-    "id": 320,
-    "pais": "El Salvador",
-    "fecha_de_relevamiento": "5/11/2025",
-    "question_code": 7.3,
-    "titulo": "Instructivo de criterios de evaluación de ensayos clínicos para la elaboración de dictamen técnico",
-    "proposito_descripcion": "Establece criterios de evaluación de ensayos clínicos para la elaboración de dictámenes de acuerdo con el cumplimiento de requisitos de análisis químico, médico, biomédico y ético metodológico.",
-    "enlace": "https://www.srs.gob.sv/?wpdmpro=instructivo-de-criterios-de-evaluacion-de-ensayos-clinicos-para-la-elaboracion-de-dictamen-tecnico\n",
-    "peso": 3
-  },
-  {
     "id": 32,
     "pais": "Colombia",
     "fecha_de_relevamiento": "09/12/2026",
@@ -3467,6 +3477,16 @@
     "titulo": "Formato para la presentación de enmiendas, nuevos centros, nuevos investigadores y consentimientos informados de protocolos de investigación (ASS-RSA-FM047)",
     "proposito_descripcion": "Presentación de enmiendas, nuevos centros/investigadores y cambios en consentimientos informados",
     "enlace": "https://www.invima.gov.co/tramites-y-servicios/requisitos-tramites",
+    "peso": 3
+  },
+  {
+    "id": 320,
+    "pais": "El Salvador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo de criterios de evaluación de ensayos clínicos para la elaboración de dictamen técnico",
+    "proposito_descripcion": "Establece criterios de evaluación de ensayos clínicos para la elaboración de dictámenes de acuerdo con el cumplimiento de requisitos de análisis químico, médico, biomédico y ético metodológico.",
+    "enlace": "https://www.srs.gob.sv/?wpdmpro=instructivo-de-criterios-de-evaluacion-de-ensayos-clinicos-para-la-elaboracion-de-dictamen-tecnico",
     "peso": 3
   },
   {
@@ -3838,6 +3858,36 @@
     "proposito_descripcion": "Aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, regulando específicamente la autorización para el uso provisional de productos farmacéuticos con fines de investigación científica o ensayo clínico (PI).",
     "enlace": "https://www.bcn.cl/leychile/navegar?idNorma=1026879",
     "peso": 4
+  },
+  {
+    "id": 134,
+    "pais": "Ecuador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo Externo IE-B.3.3.1-EC-04 v3.0 - Autorización de Ensayos Clínicos",
+    "proposito_descripcion": "Describe de forma detallada el procedimiento para la aprobación de ensayos clínicos en Ecuador por parte de ARCSA.",
+    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2025/09/IE-B.3.3.1-EC-04-Procedimiento-para-la-autorizacion-finalizacionsuspension-temporal-cierre-de-sitio-clinico-y-ensayo-clinico-y-finalizacion-anticipada-de-un-ensayo-clinico-en-el-Ecuador-V3.0.pdf",
+    "peso": 3
+  },
+  {
+    "id": 127,
+    "pais": "Ecuador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formulario de Solicitud de Aprobación de Ensayo Clínico",
+    "proposito_descripcion": "Formulario oficial dirigido al Director Ejecutivo de ARCSA para solicitar la aprobación de un ensayo clínico.",
+    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2025/11/Anexo-2_FE-B.3.3.1-EC-04-02-FORMATO-SOLICITUD.docx",
+    "peso": 3
+  },
+  {
+    "id": 568,
+    "pais": "Ecuador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo Externo IE-B.3.3-EC-01 - Importación y exportación de muestras biológicas humanas",
+    "proposito_descripcion": "Procedimiento de la ARCSA para autorizar la importación y exportación de muestras biológicas humanas con fines de investigación, la importación de productos en investigación y las enmiendas. Versión 1.0, septiembre de 2025.",
+    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2025/10/IE-B.3.3-EC-01_Autorizacion-para-importacion-y-exportacion-de-muestras-biologicas-humanas-para-fines-de-investigacion.pdf",
+    "peso": 3
   },
   {
     "id": 74,
@@ -5477,6 +5527,16 @@
     "titulo": "Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados",
     "proposito_descripcion": "Ley vigente desde el 21 de marzo de 2025 que regula el tratamiento de datos personales por sujetos obligados del sector público (instituciones y hospitales públicos): establece el aviso de privacidad, los derechos ARCO y las medidas de seguridad administrativas, físicas y técnicas. Abrogó la ley homónima de 2017.",
     "enlace": "https://dof.gob.mx/nota_detalle.php?codigo=5752569&fecha=20/03/2025",
+    "peso": 3
+  },
+  {
+    "id": 569,
+    "pais": "Ecuador",
+    "fecha_de_relevamiento": "15/12/2026",
+    "question_code": 7.3,
+    "titulo": "Instructivo Externo IE-B.3.3.1-EC-07 - Informes de seguimiento y seguridad de ensayos clínicos",
+    "proposito_descripcion": "Procedimiento de la ARCSA para presentar y revisar los informes de avance semestrales, el DSUR y el informe final de los ensayos clínicos. Versión 1.0, octubre de 2025.",
+    "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2025/10/IE-B.3.3.1-EC-07_Presentacion_revision-de-informes-de-seguimiento.pdf",
     "peso": 3
   }
 ]

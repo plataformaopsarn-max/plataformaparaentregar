@@ -27,24 +27,6 @@
     "telefonos": "Teléfono conmutador: (+57)(601) 242 50 00"
   },
   {
-    "pais": "El Salvador",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Superintendencia de Regulación Sanitaria (SRS)",
-    "sitio_web_oficial": "https://www.srs.gob.sv/",
-    "domicilio": "Blv. Merliot y Av. Jayaque, Edif. SRS, Urb. Jardines del Volcán, Santa Tecla, La Libertad Sur, La Libertad.",
-    "correo_contacto": "consultas@srs.gob.sv",
-    "telefonos": "(+503) 2522-5000"
-  },
-  {
-    "pais": "Guatemala",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Departamento de Regulación y Control de Productos Farmacéuticos y Afines (DRCPFA)",
-    "sitio_web_oficial": "https://medicamentos.mspas.gob.gt/",
-    "domicilio": "Avenida Bolívar 28-07, Zona 8, Edificio DGRVCS, Ciudad de Guatemala",
-    "correo_contacto": "consultasdrcpfa@mspas.gob.gt",
-    "telefonos": "(502) 2265-6555 al 60, Extensión 115"
-  },
-  {
     "pais": "Honduras",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Agencia de Regulación Sanitaria (ARSA)",
@@ -108,6 +90,24 @@
     "telefonos": "(506) 4003-5425; (506) 4003-5113; (506) 2257-7821 Ext. 119; (506) 2257-7821 Ext. 122"
   },
   {
+    "pais": "El Salvador",
+    "fecha_compilacion": "15/12/2026",
+    "autoridad_regulatoria": "Superintendencia de Regulación Sanitaria (SRS)",
+    "sitio_web_oficial": "https://www.srs.gob.sv/",
+    "domicilio": "Blv. Merliot y Av. Jayaque, Edif. SRS, Urb. Jardines del Volcán, Santa Tecla, La Libertad Sur, La Libertad.",
+    "correo_contacto": "consultas@srs.gob.sv",
+    "telefonos": "(+503) 2522-5000"
+  },
+  {
+    "pais": "Guatemala",
+    "fecha_compilacion": "15/12/2026",
+    "autoridad_regulatoria": "Departamento de Regulación y Control de Productos Farmacéuticos y Afines (DRCPFA)",
+    "sitio_web_oficial": "https://medicamentos.mspas.gob.gt/",
+    "domicilio": "Avenida Bolívar 28-07, Zona 8, Edificio DGRVCS, Ciudad de Guatemala",
+    "correo_contacto": "consultasdrcpfa@mspas.gob.gt",
+    "telefonos": "(502) 2265-6555 al 60, Extensión 115"
+  },
+  {
     "pais": "Perú",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Instituto Nacional de Salud (INS)",
@@ -153,15 +153,6 @@
     "telefonos": "(+58 212) 219.16.08."
   },
   {
-    "pais": "Ecuador",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA)",
-    "sitio_web_oficial": "https://www.controlsanitario.gob.ec",
-    "domicilio": "Ciudadela Samanes, Av. Francisco de Orellana y Av. Paseo del Parque, Bloque 5, en Guayaquil, Ecuador",
-    "correo_contacto": "atencionalusuario@controlsanitario.gob.ec",
-    "telefonos": "(593) 2907 074 y 04372744"
-  },
-  {
     "pais": "Cuba",
     "fecha_compilacion": "09/12/2026",
     "autoridad_regulatoria": "Centro para el Control Estatal de Medicamentos, Equipos y Dispositivos Médicos (CECMED)",
@@ -169,6 +160,15 @@
     "domicilio": "Calle 5ta A #6020 e/ 60 y 62, Miramar, Playa, La Habana, Cuba. CP 11300",
     "correo_contacto": "cecmed@cecmed.cu",
     "telefonos": "+53 7 216 4100, +53 7 216 4153, +53 7 216 4143"
+  },
+  {
+    "pais": "Ecuador",
+    "fecha_compilacion": "15/12/2026",
+    "autoridad_regulatoria": "Agencia Nacional de Regulación, Control y Vigilancia Sanitaria (ARCSA)",
+    "sitio_web_oficial": "https://www.controlsanitario.gob.ec",
+    "domicilio": "Ciudadela Samanes, Av. Francisco de Orellana y Av. Paseo del Parque, Bloque 5, en Guayaquil, Ecuador",
+    "correo_contacto": "atencionalusuario@controlsanitario.gob.ec",
+    "telefonos": "(593) 2907 074 y 04372744"
   },
   {
     "pais": "Panamá",

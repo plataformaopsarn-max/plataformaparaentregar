@@ -2182,5 +2182,29 @@
   {
     "id": 567,
     "proposito_descripcion_en": "Regulates personal data protection. Classifies health and genetic data as sensitive, requires express consent for their processing and regulates dissociation and the international transfer of medical data. Gaceta Oficial N° 90 Ordinaria of 25 August 2022."
+  },
+  {
+    "id": 568,
+    "proposito_descripcion_en": "ARCSA procedure for authorizing the import and export of human biological samples for research, the import of investigational products and amendments. Version 1.0, September 2025."
+  },
+  {
+    "id": 569,
+    "proposito_descripcion_en": "ARCSA procedure for submitting and reviewing six-monthly progress reports, the DSUR and the final report of clinical trials. Version 1.0, October 2025."
+  },
+  {
+    "id": 570,
+    "proposito_descripcion_en": "SRS guide for Good Clinical Practice inspections of research sites, sponsors, contract research organizations and ethics committees. October 2025."
+  },
+  {
+    "id": 571,
+    "proposito_descripcion_en": "Official SRS fee schedule. Item 10.1 sets the fee for evaluating clinical trial research projects."
+  },
+  {
+    "id": 572,
+    "proposito_descripcion_en": "Public DRCPFA list of accredited Research Ethics Committees and registered contract research organizations (CROs) and site management organizations (SMOs)."
+  },
+  {
+    "id": 573,
+    "proposito_descripcion_en": "Public DRCPFA registry listing the clinical trial protocols authorized in Guatemala."
   }
 ]
