@@ -1260,10 +1260,6 @@
     "proposito_descripcion_en": "Circular from Panama's Ministry of Health (2015) listing which institutional bioethics committees are accredited to approve clinical research, and establishing that all research must have their prior endorsement before it begins."
   },
   {
-    "id": 390,
-    "proposito_descripcion_en": "Executive Decree creating and regulating Panama's CNBI, establishing its structure, functions, composition, and procedures, and constituting it as the governing body and highest authority over all institutional bioethics committees in the country."
-  },
-  {
     "id": 391,
     "proposito_descripcion_en": "Operational guide from Panama's Ministry of Health explaining step by step the workflow every health research protocol must follow before being conducted: obtaining institutional agreement, registering with MINSA, and obtaining approval from an accredited bioethics committee."
   },
@@ -2206,5 +2202,21 @@
   {
     "id": 573,
     "proposito_descripcion_en": "Public DRCPFA registry listing the clinical trial protocols authorized in Guatemala."
+  },
+  {
+    "id": 574,
+    "proposito_descripcion_en": "Official CONBIOÉTICA answers on the reform of articles 41 Bis and 98 of the Ley General de Salud (DOF 15/01/2026): merger of the Research Committee into the Ethics and Research Committee, replacement of Hospital Bioethics Committees by CBAS, accreditation and renewal of registrations."
+  },
+  {
+    "id": 575,
+    "proposito_descripcion_en": "Regulates Titles III and IV of Ley 84 of 2019 (Official Gazette No. 30510-C): operation of the CNBI, accreditation of CBIs (types I and II), ethics review time frames, participant rights, compensation, post-trial access, RESEGIS registration, high-risk evaluation and DNFD evaluation of the investigational product, labeling and import. Repeals Decreto Ejecutivo N° 1843 of 2014."
+  },
+  {
+    "id": 390,
+    "proposito_descripcion_en": "Executive Decree creating and regulating Panama's CNBI, establishing its structure, functions, composition, and procedures, and constituting it as the governing body and highest authority over all institutional bioethics committees in the country. Repealed by Decreto Ejecutivo N° 21 of 23 April 2026 (Article 104)."
+  },
+  {
+    "id": 576,
+    "proposito_descripcion_en": "Official DINAVISA list of Health Research Ethics Committees (CEIS) with complementary accreditation, authorized to review clinical trials of medicines, vaccines, medical devices and in vitro diagnostic products. Updated periodically."
   }
 ]

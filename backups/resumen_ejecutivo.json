@@ -27,15 +27,6 @@
     "telefonos": "Teléfono conmutador: (+57)(601) 242 50 00"
   },
   {
-    "pais": "Honduras",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Agencia de Regulación Sanitaria (ARSA)",
-    "sitio_web_oficial": "https://arsa.gob.hn/",
-    "domicilio": "Tegucigalpa, M.D.C.: Comayagüela, Calle Los Alcaldes, frente a City Mall, Honduras.",
-    "correo_contacto": "consultas@arsa.hn",
-    "telefonos": "+504 2270-6600"
-  },
-  {
     "pais": "Uruguay",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "División Evaluación Sanitaria (DES)",
@@ -43,33 +34,6 @@
     "domicilio": "Avenida 18 de Julio 1892, Montevideo, Uruguay",
     "correo_contacto": "des@msp.gub.uy",
     "telefonos": "(+598) 1934-3021"
-  },
-  {
-    "pais": "Haití",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Direction de la Pharmacie, du Médicament et de la Médecine Traditionnelle (DPM/MT)",
-    "sitio_web_oficial": "https://mspp.gouv.ht/newsite/_direction/pageService.php?IDDir=29",
-    "domicilio": "Angle Rue Jacques Roumain et Blvd Maïs Gâté, Delmas, Haïti",
-    "correo_contacto": "dpmmt@mspp.gouv.ht",
-    "telefonos": "(509) 4039-9803, (509) 2226-8164, (509) 3800-1411"
-  },
-  {
-    "pais": "Nicaragua",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Comité Nacional de Investigación en Salud (CONIS) y Autoridad Nacional de Regulación Sanitaria (ANRS)",
-    "sitio_web_oficial": "https://www.minsa.gob.ni/entidades/regulaci%C3%B3n-sanitaria",
-    "domicilio": "Complejo Nacional de Salud “Dra. Concepción Palacios”, costado oeste Colonia Primero de Mayo, Managua, Nicaragua.",
-    "correo_contacto": null,
-    "telefonos": "Central telefónica del MINSA: (505) 2289-4700; PBX: (505) 2264-7630 y (505) 2264-7730"
-  },
-  {
-    "pais": "México",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
-    "sitio_web_oficial": "https://www.gob.mx/cofepris",
-    "domicilio": "Oklahoma 14 Col. Nápoles, Demarcación Territorial Benito Juárez, Ciudad de México, C.P. 03810. El horario de atención es de lunes a viernes de 9:00 a 18:00 horas.",
-    "correo_contacto": "contacto@cofepris.gob.mx",
-    "telefonos": "El teléfono de la oficina central es 55 5080-5200. Hay una línea de atención ciudadana sin costo: 800 033-5050. Para el área de Ensayos Clínicos, las extensiones son 1072 y 4373."
   },
   {
     "pais": "República Dominicana",
@@ -108,6 +72,42 @@
     "telefonos": "(502) 2265-6555 al 60, Extensión 115"
   },
   {
+    "pais": "Haití",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Direction de la Pharmacie, du Médicament et de la Médecine Traditionnelle (DPM/MT)",
+    "sitio_web_oficial": "https://mspp.gouv.ht/newsite/_direction/pageService.php?IDDir=29",
+    "domicilio": "Angle Rue Jacques Roumain et Blvd Maïs Gâté, Delmas, Haïti",
+    "correo_contacto": "dpmmt@mspp.gouv.ht",
+    "telefonos": "(509) 4039-9803, (509) 2226-8164, (509) 3800-1411"
+  },
+  {
+    "pais": "Honduras",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Agencia de Regulación Sanitaria (ARSA)",
+    "sitio_web_oficial": "https://arsa.gob.hn/",
+    "domicilio": "Tegucigalpa, M.D.C.: Comayagüela, Calle Los Alcaldes, frente a City Mall, Honduras.",
+    "correo_contacto": "consultas@arsa.hn",
+    "telefonos": "+504 2270-6600"
+  },
+  {
+    "pais": "México",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Comisión Federal para la Protección contra Riesgos Sanitarios (COFEPRIS)",
+    "sitio_web_oficial": "https://www.gob.mx/cofepris",
+    "domicilio": "Oklahoma 14 Col. Nápoles, Demarcación Territorial Benito Juárez, Ciudad de México, C.P. 03810. El horario de atención es de lunes a viernes de 9:00 a 18:00 horas.",
+    "correo_contacto": "contacto@cofepris.gob.mx",
+    "telefonos": "El teléfono de la oficina central es 55 5080-5200. Hay una línea de atención ciudadana sin costo: 800 033-5050. Para el área de Ensayos Clínicos, las extensiones son 1072 y 4373."
+  },
+  {
+    "pais": "Nicaragua",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Comité Nacional de Investigación en Salud (CONIS) y Autoridad Nacional de Regulación Sanitaria (ANRS)",
+    "sitio_web_oficial": "https://www.minsa.gob.ni/entidades/regulaci%C3%B3n-sanitaria",
+    "domicilio": "Complejo Nacional de Salud “Dra. Concepción Palacios”, costado oeste Colonia Primero de Mayo, Managua, Nicaragua.",
+    "correo_contacto": null,
+    "telefonos": "Central telefónica del MINSA: (505) 2289-4700; PBX: (505) 2264-7630 y (505) 2264-7730"
+  },
+  {
     "pais": "Perú",
     "fecha_compilacion": "18/06/2026",
     "autoridad_regulatoria": "Instituto Nacional de Salud (INS)",
@@ -117,15 +117,6 @@
     "telefonos": "Conmutador general: (+51) 748-0000 - Central telefónica INS: (+51) 748-1111"
   },
   {
-    "pais": "Paraguay",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)",
-    "sitio_web_oficial": "https://www.dinavisa.gov.py",
-    "domicilio": "Iturbe 883 casi Manuel Domínguez, Asunción, Paraguay.",
-    "correo_contacto": "secretariageneral@dinavisa.gov.py",
-    "telefonos": "(+595) 021 453 666"
-  },
-  {
     "pais": "Chile",
     "fecha_compilacion": "07/12/2026",
     "autoridad_regulatoria": "Instituto de Salud Pública de Chile (ISP)",
@@ -133,15 +124,6 @@
     "domicilio": "Av. Marathon 1000, Ñuñoa - Santiago",
     "correo_contacto": "estudiosclinicos@ispch.cl",
     "telefonos": "Mesa Central: (56) 22575 5100 - Ensayos clínicos: (56-2) 25755377 - Contacto: 2 2575 5103"
-  },
-  {
-    "pais": "Jamaica",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "División de Normas y Regulación (Standards and Regulation Division, SRD)",
-    "sitio_web_oficial": "https://www.moh.gov.jm/",
-    "domicilio": "10-16 Grenada Way, Kingston 5.",
-    "correo_contacto": "pr@moh.gov.jm o info@moh.gov.jm",
-    "telefonos": "876-633-8172 | 876-633-7771."
   },
   {
     "pais": "Venezuela",
@@ -171,13 +153,13 @@
     "telefonos": "(593) 2907 074 y 04372744"
   },
   {
-    "pais": "Panamá",
-    "fecha_compilacion": "18/06/2026",
-    "autoridad_regulatoria": "Regulación de Investigación para la Salud (RegulaIPS) y Dirección Nacional de Farmacia y Drogas (DNFD), del Ministerio de Salud (MINSA)",
-    "sitio_web_oficial": "https://www.minsa.gob.pa",
-    "domicilio": "Antiguo Hospital Gorgas, Calle Gorgas, Corregimiento de Ancón, Panamá. La sede principal del MINSA se encuentra en el Hospital Gorgas, Ancón, Ciudad de Panamá.",
-    "correo_contacto": "RegulaIPS: regulaips@minsa.gob.pa y rips.minsa@outlook.com; MINSA General: saludaldia@minsa.gob.pa",
-    "telefonos": "RegulaIPS: 512-9479; DNFD: 512-9162; MINSA General: Central telefónica 512-9200"
+    "pais": "Jamaica",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "División de Normas y Regulación (Standards and Regulation Division, SRD)",
+    "sitio_web_oficial": "https://www.moh.gov.jm/",
+    "domicilio": "10-16 Grenada Way, Kingston 5.",
+    "correo_contacto": "pr@moh.gov.jm o info@moh.gov.jm",
+    "telefonos": "876-633-8172 | 876-633-7771."
   },
   {
     "pais": "Trinidad y Tobago",
@@ -214,5 +196,23 @@
     "domicilio": "Calle Muñoz Cornejo #2808, esq. Vincenti, Zona Sopocachi, La Paz - Bolivia",
     "correo_contacto": "vigilancia.agemed@minsalud.gob.bo; fiscalizacion@agemed.gob.bo; denuncia.medicamentos@minsalud.gob.bo",
     "telefonos": "Teléfonos principales: (591-2) 2119831 - (591-2) 2112598. Autorización de Comercialización: (591-2) 2129202. Vigilancia y Control: (591-2) 2120952. Evaluación de Tecnologías en Salud y Uso Racional: (591-2) 2156297. Ministerio de Salud (ente rector): (591-2) 2490554"
+  },
+  {
+    "pais": "Panamá",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Regulación de Investigación para la Salud (RegulaIPS) y Dirección Nacional de Farmacia y Drogas (DNFD), del Ministerio de Salud (MINSA)",
+    "sitio_web_oficial": "https://www.minsa.gob.pa",
+    "domicilio": "Antiguo Hospital Gorgas, Calle Gorgas, Corregimiento de Ancón, Panamá. La sede principal del MINSA se encuentra en el Hospital Gorgas, Ancón, Ciudad de Panamá.",
+    "correo_contacto": "RegulaIPS: regulaips@minsa.gob.pa y rips.minsa@outlook.com; MINSA General: saludaldia@minsa.gob.pa",
+    "telefonos": "RegulaIPS: 512-9479; DNFD: 512-9162; MINSA General: Central telefónica 512-9200"
+  },
+  {
+    "pais": "Paraguay",
+    "fecha_compilacion": "17/12/2026",
+    "autoridad_regulatoria": "Dirección Nacional de Vigilancia Sanitaria (DINAVISA)",
+    "sitio_web_oficial": "https://www.dinavisa.gov.py",
+    "domicilio": "Iturbe 883 casi Manuel Domínguez, Asunción, Paraguay.",
+    "correo_contacto": "secretariageneral@dinavisa.gov.py",
+    "telefonos": "(+595) 021 453 666"
   }
 ]

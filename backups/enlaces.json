@@ -1700,13 +1700,23 @@
     "peso": 2
   },
   {
+    "id": 171,
+    "pais": "Haití",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Normas para el Registro Sanitario y Acreditación de Laboratorios (DPM/MT) / Enregistrement d'un laboratoire et obtention d'AMM",
+    "proposito_descripcion": "Funciona como la guía práctica de la DPM/MT para el registro de productos farmacéuticos (especialidades y genéricos) y la acreditación de laboratorios. Detalla la documentación requerida (incluyendo BPM/GMP), las tasas y los formularios. Es la fuente principal para entender el proceso de Autorización de Comercialización (AMM).",
+    "enlace": "https://mspp.gouv.ht/sites/default/files/publications/Normes%20et%20Procedures%20de%20la%20DPMMT.pdf",
+    "peso": 4
+  },
+  {
     "id": 210,
     "pais": "México",
-    "fecha_de_relevamiento": "15/10/2025",
+    "fecha_de_relevamiento": "17/12/2026",
     "question_code": 7.3,
     "titulo": "Guía para la Solicitud de Protocolos de Investigación en Seres Humanos (COFEPRIS-04-010)",
     "proposito_descripcion": "Proveer instrucciones detalladas a los solicitantes sobre cómo completar la información y adjuntar la documentación requerida en la plataforma DIGIPRIS para el trámite de autorización inicial de un protocolo.",
-    "enlace": "https://www.gob.mx/cms/uploads/attachment/file/910864/Gu_a_para_la_solicitud_de_Protocolos_04-010_DIGIPRiS.pdf",
+    "enlace": "https://www.gob.mx/cms/uploads/attachment/file/1100929/GU_A_PARA_LA_SOLICITUD_DE_PROTOCOLOS_DE_INVESTIGACI_N.PDF",
     "peso": 3
   },
   {
@@ -2550,6 +2560,16 @@
     "peso": 2
   },
   {
+    "id": 328,
+    "pais": "Haití",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Politique Nationale de Recherche en Santé (Janvier 2020)",
+    "proposito_descripcion": "Define el marco estratégico nacional, los ejes de gobernanza y el Agenda Nacional de Investigación. Es el documento guía para el fortalecimiento del sistema de salud a través de datos probatorios y regula la transparencia en la difusión de resultados de investigación.",
+    "enlace": "https://mspp.gouv.ht/sites/default/files/publications/Politique%20Nationale%20de%20Recherche%20en%20Sant%c3%a9%20-%20MSPP%2021%20janvier%202020.pdf",
+    "peso": 3
+  },
+  {
     "id": 541,
     "pais": "Canadá",
     "fecha_de_relevamiento": "noviembre 2026",
@@ -2588,6 +2608,16 @@
     "proposito_descripcion": "Ficha parlamentaria del proyecto de ley que reformaría la ley federal de privacidad del sector privado; permite seguir su trámite.",
     "enlace": "https://www.parl.ca/legisinfo/en/bill/45-1/C-36",
     "peso": 2
+  },
+  {
+    "id": 574,
+    "pais": "México",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.3,
+    "titulo": "Preguntas frecuentes sobre la reforma a la LGS en materia de comités (CONBIOÉTICA)",
+    "proposito_descripcion": "Respuestas oficiales de la CONBIOÉTICA sobre la reforma a los artículos 41 Bis y 98 de la Ley General de Salud (DOF 15/01/2026): integración del Comité de Investigación en el Comité de Ética e Investigación, sustitución de los Comités Hospitalarios de Bioética por los CBAS, acreditación y renovación de registros.",
+    "enlace": "https://www.gob.mx/salud/conbioetica/articulos/preguntas-frecuentes-421415",
+    "peso": 3
   },
   {
     "id": 299,
@@ -2780,6 +2810,16 @@
     "peso": 3
   },
   {
+    "id": 395,
+    "pais": "Nicaragua",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Normativa 063:2025 (Res. 0009/2025)",
+    "proposito_descripcion": "Aprueba la actualización de la Normativa 063 de Farmacovigilancia y su manual correspondiente en Nicaragua. Su propósito es regular la organización y operación de los procesos técnicos y administrativos para vigilar la seguridad y la relación beneficio-riesgo de los productos farmacéuticos en el territorio nacional",
+    "enlace": "https://www.minsa.gob.ni/publicaciones/autoridad-nacional-de-regulacion-sanitaria/resolucion-administrativa-0009-2025",
+    "peso": 4
+  },
+  {
     "id": 55,
     "pais": "Chile",
     "fecha_de_relevamiento": "13/10/2025",
@@ -2850,6 +2890,16 @@
     "peso": 3
   },
   {
+    "id": 575,
+    "pais": "Panamá",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Ejecutivo N° 21 de 23 de abril de 2026",
+    "proposito_descripcion": "Reglamenta los Títulos III y IV de la Ley 84 de 2019 (Gaceta Oficial N° 30510-C): funcionamiento del CNBI, acreditación de los CBI (tipos I y II), plazos de revisión ética, derechos de los participantes, compensación, acceso posterior al estudio, registro en RESEGIS, evaluación de riesgo alto y del producto en investigación por la DNFD, etiquetado e importación. Deroga el Decreto Ejecutivo N° 1843 de 2014.",
+    "enlace": "https://www.minsa.gob.pa/normatividad/decreto-ejecutivo-ndeg-21-jueves-23-de-abril-2026-que-reglamenta-los-titulos-iii-y-iv",
+    "peso": 3
+  },
+  {
     "id": 552,
     "pais": "Brasil",
     "fecha_de_relevamiento": "07/12/2026",
@@ -2907,6 +2957,26 @@
     "titulo": "Nota Técnica nº 74/2026/SEI/COPEC/DIRE2/ANVISA",
     "proposito_descripcion": "Plan de ANVISA para implementar las guías ICH E6(R3) (Principios y Anexo 1) y E8(R1) a partir del 1 de agosto de 2027.",
     "enlace": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/pesquisaclinica/inspecao-boas-praticas-clinicas/guias-e-manuais/nt_74_2026_plano-internalizacao-e8-e-e6.pdf/@@display-file/file",
+    "peso": 3
+  },
+  {
+    "id": 354,
+    "pais": "Paraguay",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Requisitos de Ensayos Clínicos",
+    "proposito_descripcion": "Establece y lista los requisitos y formularios necesarios para obtener la autorización de ensayos clínicos con medicamentos, vacunas y dispositivos médicos en Paraguay.",
+    "enlace": "https://dinavisa.gov.py/wp-content/uploads/2025/09/1.-INF-DI-01-Requisitos-de-Ensayos-Clinicos.pdf",
+    "peso": 3
+  },
+  {
+    "id": 576,
+    "pais": "Paraguay",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.3,
+    "titulo": "Registro de Comités de Ética en Investigación para la Salud acreditados (INF-DI-15)",
+    "proposito_descripcion": "Listado oficial de DINAVISA de los Comités de Ética en la Investigación para la Salud (CEIS) con acreditación complementaria, habilitados para evaluar ensayos clínicos con medicamentos, vacunas, dispositivos médicos y productos de diagnóstico de uso in vitro. Se actualiza periódicamente.",
+    "enlace": "https://dinavisa.gov.py/wp-content/uploads/2026/11/INF-DI-15-Registro-de-Comites-de-Etica-en-Investigacion-NOV-2026.pdf",
     "peso": 3
   },
   {
@@ -3600,6 +3670,16 @@
     "peso": 3
   },
   {
+    "id": 169,
+    "pais": "Haití",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Décret du 28 décembre 2005 portant Organisation du Ministère de la Santé Publique et de la Population (MSPP)",
+    "proposito_descripcion": "Define la estructura, misiones y funciones de las diferentes direcciones dentro del Ministerio de Salud. Es fundamental porque establece formalmente las responsabilidades de la DPM/MT (regulación de productos farmacéuticos) y la DELR (planificación y promoción de la investigación), delineando la separación de funciones.",
+    "enlace": "https://www.mspp.gouv.ht/sites/default/files/publications/Loi_Organique.pdf",
+    "peso": 4
+  },
+  {
     "id": 447,
     "pais": "Colombia",
     "fecha_de_relevamiento": "junio 2026",
@@ -3637,16 +3717,6 @@
     "titulo": "Resolución 3823 de 1997",
     "proposito_descripcion": "Regulación de actividades de desarrollo científico y tecnológico en el sector salud, incluyendo la evaluación de proyectos de investigación en medicamentos por el INVIMA (artículo 6°). Nota: el Capítulo I sobre la Comisión Asesora de Ciencia y Tecnología (artículos 1, 2 y 3) fue derogado por la Resolución 631 de 1999.",
     "enlace": "https://www.unisanitas.edu.co/documents/304576303/324821504/Resolución_3823+de+1997.pdf",
-    "peso": 4
-  },
-  {
-    "id": 169,
-    "pais": "Haití",
-    "fecha_de_relevamiento": "junio 2026",
-    "question_code": 7.1,
-    "titulo": "Décret du 28 décembre 2005 portant Organisation du Ministère de la Santé Publique et de la Population (MSPP)",
-    "proposito_descripcion": "Define la estructura, misiones y funciones de las diferentes direcciones dentro del Ministerio de Salud. Es fundamental porque establece formalmente las responsabilidades de la DPM/MT (regulación de productos farmacéuticos) y la DELR (planificación y promoción de la investigación), delineando la separación de funciones.",
-    "enlace": "https://docs.google.com/viewerng/viewer?url=https://primary.jwwb.nl/plugin-documents/41af842cb2724f91ea754fe3caf323d97c89a2f9.pdf",
     "peso": 4
   },
   {
@@ -4110,16 +4180,6 @@
     "peso": 5
   },
   {
-    "id": 171,
-    "pais": "Haití",
-    "fecha_de_relevamiento": "junio 2026",
-    "question_code": 7.1,
-    "titulo": "Normas para el Registro Sanitario y Acreditación de Laboratorios (DPM/MT) / Enregistrement d'un laboratoire et obtention d'AMM",
-    "proposito_descripcion": "Funciona como la guía práctica de la DPM/MT para el registro de productos farmacéuticos (especialidades y genéricos) y la acreditación de laboratorios. Detalla la documentación requerida (incluyendo BPM/GMP), las tasas y los formularios. Es la fuente principal para entender el proceso de Autorización de Comercialización (AMM).",
-    "enlace": "https://web.archive.org/web/20240621072646/http://mspp.gouv.ht:80/site/downloads/Normes%20et%20Procedures%20de%20la%20DPMMT.pdf",
-    "peso": 4
-  },
-  {
     "id": 172,
     "pais": "Haití",
     "fecha_de_relevamiento": "junio 2026",
@@ -4180,16 +4240,6 @@
     "peso": 3
   },
   {
-    "id": 195,
-    "pais": "Nicaragua",
-    "fecha_de_relevamiento": "17/10/2025",
-    "question_code": 7.1,
-    "titulo": "Resolución Administrativa N° 0009/2025, \"Actualización de la Normativa 063 Farmacovigilancia y Manual de Notificación\"",
-    "proposito_descripcion": "Establece los plazos y mecanismos para la notificación de sospechas de reacciones adversas (incluyendo RASI/SUSARs) y los requisitos para los Informes Periódicos de Seguridad (IPS/DSUR).",
-    "enlace": "https://www.minsa.gob.ni/sites/default/files/publicaciones/Resolucion%20Administrativa%200009%202025%20Actualizacion%20de%20la%20Normativa%20063%20Farmacovigilancia%20y%20Manual%20de%20Notificacion%20de%20Sospecha%20de%20Reaccions%20Adversas%20Asociada%20a%20Medicamentos.docx.pdf",
-    "peso": 4
-  },
-  {
     "id": 196,
     "pais": "Nicaragua",
     "fecha_de_relevamiento": "17/10/2025",
@@ -4228,6 +4278,16 @@
     "proposito_descripcion": "Ley vigente desde el 21 de marzo de 2025 que regula el tratamiento de datos personales por particulares (incluidos patrocinadores y entidades privadas): exige aviso de privacidad, consentimiento expreso y por escrito para datos personales sensibles de salud, y respeto de los derechos ARCO. Abrogó la ley homónima de 2010.",
     "enlace": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
     "peso": 3
+  },
+  {
+    "id": 195,
+    "pais": "Nicaragua",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución Administrativa N° 0009/2025, \"Actualización de la Normativa 063 Farmacovigilancia y Manual de Notificación\"",
+    "proposito_descripcion": "Establece los plazos y mecanismos para la notificación de sospechas de reacciones adversas (incluyendo RASI/SUSARs) y los requisitos para los Informes Periódicos de Seguridad (IPS/DSUR).",
+    "enlace": "https://www.minsa.gob.ni/sites/default/files/publicaciones/Resolucion%20Administrativa%200009%202025%20Actualizacion%20de%20la%20Normativa%20063%20Farmacovigilancia%20y%20Manual%20de%20Notificacion%20de%20Sospecha.pdf",
+    "peso": 4
   },
   {
     "id": 201,
@@ -4750,16 +4810,6 @@
     "peso": 4
   },
   {
-    "id": 328,
-    "pais": "Haití",
-    "fecha_de_relevamiento": "junio 2026",
-    "question_code": 7.1,
-    "titulo": "Politique Nationale de Recherche en Santé (Janvier 2020)",
-    "proposito_descripcion": "Define el marco estratégico nacional, los ejes de gobernanza y el Agenda Nacional de Investigación. Es el documento guía para el fortalecimiento del sistema de salud a través de datos probatorios y regula la transparencia en la difusión de resultados de investigación.",
-    "enlace": "https://mspp.gouv.ht/site/downloads/Politique%20Nationale%20de%20Recherche%20en%20Sant%C3%A9%20-%20MSPP%2021%20janvier%202020.pdf",
-    "peso": 3
-  },
-  {
     "id": 329,
     "pais": "Chile",
     "fecha_de_relevamiento": "27/12/2025",
@@ -4980,16 +5030,6 @@
     "peso": 4
   },
   {
-    "id": 354,
-    "pais": "Paraguay",
-    "fecha_de_relevamiento": "02/03/2026",
-    "question_code": 7.1,
-    "titulo": "Requisitos de Ensayos Clínicos",
-    "proposito_descripcion": "Establece y lista los requisitos y formularios necesarios para obtener la autorización de ensayos clínicos con medicamentos, vacunas y dispositivos médicos en Paraguay.",
-    "enlace": "https://dinavisa.gov.py/wp-content/uploads/2023/09/Requisitos-de-Ensayos-Clinicos.pdf",
-    "peso": 3
-  },
-  {
     "id": 355,
     "pais": "Paraguay",
     "fecha_de_relevamiento": "02/03/2026",
@@ -5180,26 +5220,6 @@
     "peso": 3
   },
   {
-    "id": 390,
-    "pais": "Panamá",
-    "fecha_de_relevamiento": "9/3/2026",
-    "question_code": 7.1,
-    "titulo": "Decreto Ejecutivo N° 1843 de 2014",
-    "proposito_descripcion": "Decreto Ejecutivo que crea y reglamenta el Comité Nacional de Bioética de la Investigación (CNBI) de Panamá, estableciendo su estructura, funciones, composición y procedimientos, constituyéndolo como ente rector y autoridad máxima sobre todos los comités institucionales de bioética del país.",
-    "enlace": "https://cnbi.senacyt.gob.pa/wp-content/uploads/2019/07/Decreto-Ejecutivo-N1843-del-16-de-diciembre-de-2014-unificado.pdf",
-    "peso": 4
-  },
-  {
-    "id": 395,
-    "pais": "Nicaragua",
-    "fecha_de_relevamiento": "9/3/2026",
-    "question_code": 7.1,
-    "titulo": "Normativa 063:2025 (Res. 0009/2025).",
-    "proposito_descripcion": "Aprueba la actualización de la Normativa 063 de Farmacovigilancia y su manual correspondiente en Nicaragua. Su propósito es regular la organización y operación de los procesos técnicos y administrativos para vigilar la seguridad y la relación beneficio-riesgo de los productos farmacéuticos en el territorio nacional",
-    "enlace": "https://www.minsa.gob.ni/publicaciones/autoridad-nacional-de-regulacion-sanitaria/resolucion-administrativa-0009-2025",
-    "peso": 4
-  },
-  {
     "id": 396,
     "pais": "Nicaragua",
     "fecha_de_relevamiento": "9/3/2026",
@@ -5297,6 +5317,16 @@
     "titulo": "Resolución Exenta N° 5161, de 2016, del ISP",
     "proposito_descripcion": "Actualiza la Guía para la autorización y control del uso de productos farmacéuticos en ensayos clínicos. Regula la presentación, evaluación y vigencia de la autorización de uso de productos farmacéuticos en investigación.",
     "enlace": "https://www.ispch.cl/sites/default/files/normativa_anamed/medicamentos/Resoluci%C3%B3n%20Exenta%205.161.pdf",
+    "peso": 4
+  },
+  {
+    "id": 390,
+    "pais": "Panamá",
+    "fecha_de_relevamiento": "17/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Ejecutivo N° 1843 de 2014",
+    "proposito_descripcion": "Decreto Ejecutivo que crea y reglamenta el Comité Nacional de Bioética de la Investigación (CNBI) de Panamá, estableciendo su estructura, funciones, composición y procedimientos, constituyéndolo como ente rector y autoridad máxima sobre todos los comités institucionales de bioética del país. Derogado por el Decreto Ejecutivo N° 21 de 23 de abril de 2026 (artículo 104).",
+    "enlace": "https://cnbi.senacyt.gob.pa/wp-content/uploads/2019/07/Decreto-Ejecutivo-N1843-del-16-de-diciembre-de-2014-unificado.pdf",
     "peso": 4
   },
   {
