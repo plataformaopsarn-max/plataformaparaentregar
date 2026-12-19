@@ -1396,10 +1396,6 @@
     "proposito_descripcion_en": "Law on Pharmaceutical Products, Medical Devices, and Health Products. Legal framework for managing health products."
   },
   {
-    "id": 265,
-    "proposito_descripcion_en": "Amends and supplements the clinical trial authorization procedure."
-  },
-  {
     "id": 266,
     "proposito_descripcion_en": "Sponsor Registration Application. Used to register the sponsor as such in REPEC."
   },
@@ -1608,10 +1604,6 @@
     "proposito_descripcion_en": "Regulates special access pathways to medicines, including those in the research phase for serious conditions with no therapeutic alternative, such as the \"Early Access Medicine\" and the \"Compassionate Use Medicine.\""
   },
   {
-    "id": 299,
-    "proposito_descripcion_en": "\"Registro Sanitario\" [Sanitary Registration] section of the INHRR portal."
-  },
-  {
     "id": 509,
     "proposito_descripcion_en": "FDA regulation on the protection of human subjects: informed consent, emergency situations and additional safeguards for children."
   },
@@ -1656,20 +1648,8 @@
     "proposito_descripcion_en": "This law establishes individuals' rights to the privacy of their personal information and the obligations of organizations that collect and process such data."
   },
   {
-    "id": 253,
-    "proposito_descripcion_en": "The online form through which all new drug registration and supplement applications are submitted."
-  },
-  {
-    "id": 254,
-    "proposito_descripcion_en": "Although no longer used for submission, the PDF files of the former Forms A, B, C, and D remain useful as a reference for understanding the structure and type of information to prepare when completing the electronic form."
-  },
-  {
     "id": 255,
     "proposito_descripcion_en": "The most important guidance document for the submission process. Describes step by step how a local Agent must use the electronic platform (Google Forms) to submit an NDS or a supplement."
-  },
-  {
-    "id": 256,
-    "proposito_descripcion_en": "Details the technical content to be included in each section of the NDS dossier. Provides a checklist of the chemical, pharmaceutical (including pharmacodynamic and pharmacokinetic), toxicological, and clinical data required for evaluation."
   },
   {
     "id": 383,
@@ -2024,10 +2004,6 @@
     "proposito_descripcion_en": "The NIH's public registry of clinical trials, where studies are registered and updates and results are posted."
   },
   {
-    "id": 530,
-    "proposito_descripcion_en": "FDA guidance that adopts ICH E6(R3) as the Good Clinical Practice reference, with guidance on the responsibilities of the sponsor, the investigator and the IRB."
-  },
-  {
     "id": 531,
     "proposito_descripcion_en": "FDA guidance on IRB registration, which clarifies that registration is not accreditation or certification."
   },
@@ -2218,5 +2194,69 @@
   {
     "id": 576,
     "proposito_descripcion_en": "Official DINAVISA list of Health Research Ethics Committees (CEIS) with complementary accreditation, authorized to review clinical trials of medicines, vaccines, medical devices and in vitro diagnostic products. Updated periodically."
+  },
+  {
+    "id": 577,
+    "proposito_descripcion_en": "Amends Article 9 of the Regulation approved by Decreto Supremo N° 016-2011-SA to add Austria as a high health surveillance country. Contains the current list of high health surveillance countries, relevant to authorizing clinical trials with products approved in those countries."
+  },
+  {
+    "id": 578,
+    "proposito_descripcion_en": "Health Directive on the establishment and registration of Research Ethics Committees in Peru, approved by Resolución de Presidencia Ejecutiva N° 000083-2026-INS/PE. Governs the general registry of ethics committees kept by the INS."
+  },
+  {
+    "id": 579,
+    "proposito_descripcion_en": "Governs the clinical trial authorization procedure at the INS: registration of the application in REPEC, filing through the Mesa de Partes Digital, review and response rounds, DIGEMID's binding technical opinion and notification. Approved by Resolución de Gerencia General N° 000080-2026-INS/GG, which repealed the procedure approved by Resolución Jefatural N.° 252-2022-J-OPE/INS."
+  },
+  {
+    "id": 265,
+    "proposito_descripcion_en": "Repealed. It approved the clinical trial authorization procedure; it was repealed by Resolución de Gerencia General N° 000080-2026-INS/GG, which approved Directiva Administrativa N° 010-INS/DIIS-2026."
+  },
+  {
+    "id": 580,
+    "proposito_descripcion_en": "Requires the current certification or accreditation from the country of origin when the initial ethics review was done by an international ethics committee; without it, the protocol must be reviewed by a local committee certified by CONABIOS."
+  },
+  {
+    "id": 581,
+    "proposito_descripcion_en": "Adds a paragraph to article 9.3.1 of the CONABIOS Manual on minors aged 0 to 6: sworn statement of sole representation in observational or minimal-risk studies and exceptions to consent in interventional studies."
+  },
+  {
+    "id": 582,
+    "proposito_descripcion_en": "Sets CONABIOS review fees for protocols, amendments and requests for No Objection, depending on whether the sponsor is national or international, and provides that no institution is exempt from payment."
+  },
+  {
+    "id": 583,
+    "proposito_descripcion_en": "Provides that CONABIOS does not accept protocols initially reviewed by ethics committees it has not certified, and sets the committee certification requirements and their five-year validity."
+  },
+  {
+    "id": 256,
+    "proposito_descripcion_en": "Ministry of Health requirements for registering a new drug (September 2025 version). Sets out the forms, the fee and the content of the four NDS dossiers: chemical, pharmaceutical (pharmacodynamic, pharmacokinetic, toxicological and clinical) and manufacturing data."
+  },
+  {
+    "id": 253,
+    "proposito_descripcion_en": "Online form provided for in the 2022 Guidelines for Agents for submitting drug registration and supplement applications. The Ministry's September 2025 requirements describe paper submission."
+  },
+  {
+    "id": 254,
+    "proposito_descripcion_en": "Forms A, B, C and D of the New Drug Submission (NDS) in PDF. The Ministry's September 2025 requirements call for Forms A, B and C to be completed."
+  },
+  {
+    "id": 584,
+    "proposito_descripcion_en": "National Budget Law 2025-2029. Its Article 371 creates the Uruguayan Health Surveillance Agency (AViSU), linked to the Ministry of Public Health, and assigns it, among other duties, the authorization and oversight of clinical trials."
+  },
+  {
+    "id": 585,
+    "proposito_descripcion_en": "Public list of accredited Institutional Research Ethics Committees (CEIIs), published by the Ministry of Public Health in the National Research Ethics Commission section."
+  },
+  {
+    "id": 299,
+    "proposito_descripcion_en": "INHRR Instructions and Forms page. Includes the Clinical Protocol Authorization Application for Pharmaceutical Specialties (F-RCDM-011) and the National Serious Adverse Event Report in Clinical Studies of Pharmaceutical Specialties (F-RCDM-014)."
+  },
+  {
+    "id": 586,
+    "proposito_descripcion_en": "Draft norm submitted to public consultation by the INHRR. Not in force. It provides for prior approval by an accredited ethics committee, a national clinical trial registry database and adverse event reporting time frames."
+  },
+  {
+    "id": 530,
+    "proposito_descripcion_en": "FDA guidance adopting ICH E6(R3) as the Good Clinical Practice reference, with guidance on sponsor, investigator and ethics committee responsibilities. It includes in final form the Principles, Annex 1 and Annex 2, on trials with decentralized elements, pragmatic designs and real-world data."
   }
 ]

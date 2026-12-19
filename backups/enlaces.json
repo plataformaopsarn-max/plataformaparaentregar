@@ -2150,26 +2150,6 @@
     "peso": 4
   },
   {
-    "id": 253,
-    "pais": "Trinidad y Tobago",
-    "fecha_de_relevamiento": "11/11/2023",
-    "question_code": 7.2,
-    "titulo": "Formulario Electrónico Unificado (antiguos Formularios A, B, C y D)",
-    "proposito_descripcion": "Este es el formulario en línea a través del cual se realizan todas las nuevas solicitudes de registro de medicamentos y suplementos.",
-    "enlace": "https://forms.gle/nmVuc7bLe6fheipi6",
-    "peso": 3
-  },
-  {
-    "id": 254,
-    "pais": "Trinidad y Tobago",
-    "fecha_de_relevamiento": "11/11/2023",
-    "question_code": 7.2,
-    "titulo": "Formularios de Referencia (PDF)",
-    "proposito_descripcion": "Aunque ya no se utilizan para la presentación, los archivos PDF de los antiguos formularios A, B, C y D siguen siendo útiles como referencia para comprender la estructura y el tipo de información que se debe preparar para completar el formulario electrónico.",
-    "enlace": "https://health.gov.tt/sites/default/files/2023-01/New%20Drug%20%20%20and%20Supplemental%20Forms%20A%20B%20C%20and%20D.pdf",
-    "peso": 3
-  },
-  {
     "id": 255,
     "pais": "Trinidad y Tobago",
     "fecha_de_relevamiento": "11/11/2023",
@@ -2210,16 +2190,6 @@
     "peso": 3
   },
   {
-    "id": 256,
-    "pais": "Trinidad y Tobago",
-    "fecha_de_relevamiento": "11/11/2023",
-    "question_code": 7.3,
-    "titulo": "Detailed Requirements For New Drug Submission",
-    "proposito_descripcion": "Este documento detalla el contenido técnico que debe incluirse en cada sección del dossier de la NDS. Proporciona una lista de verificación de los datos químicos, farmacéuticos (incluyendo farmacodinámicos y farmacocinéticos), toxicológicos y clínicos requeridos para la evaluación.",
-    "enlace": "https://health.gov.tt/sites/default/files/2023-01/Detailed%20Requirements%20For%20New%20Drug%20Submission.pdf",
-    "peso": 3
-  },
-  {
     "id": 527,
     "pais": "Estados Unidos",
     "fecha_de_relevamiento": "octubre 2026",
@@ -2250,16 +2220,6 @@
     "peso": 4
   },
   {
-    "id": 530,
-    "pais": "Estados Unidos",
-    "fecha_de_relevamiento": "octubre 2026",
-    "question_code": 7.3,
-    "titulo": "Guía ICH E6(R3) de Buenas Prácticas Clínicas",
-    "proposito_descripcion": "Guía de la FDA que adopta ICH E6(R3) como referencia de Buenas Prácticas Clínicas, con orientación sobre responsabilidades del patrocinador, del investigador y del comité de ética.",
-    "enlace": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
-    "peso": 4
-  },
-  {
     "id": 531,
     "pais": "Estados Unidos",
     "fecha_de_relevamiento": "octubre 2026",
@@ -2278,6 +2238,16 @@
     "proposito_descripcion": "Guía de la FDA para determinar cuándo un estudio en humanos requiere IND y cuándo está exento.",
     "enlace": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/investigational-new-drug-applications-inds-determining-whether-human-research-studies-can-be",
     "peso": 3
+  },
+  {
+    "id": 530,
+    "pais": "Estados Unidos",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.3,
+    "titulo": "Guía ICH E6(R3) de Buenas Prácticas Clínicas",
+    "proposito_descripcion": "Guía de la FDA que adopta ICH E6(R3) como referencia de Buenas Prácticas Clínicas, con orientación sobre responsabilidades del patrocinador, del investigador y del comité de ética. Incluye en versión final los Principios, el Anexo 1 y el Anexo 2, sobre ensayos con elementos descentralizados, diseños pragmáticos y datos del mundo real.",
+    "enlace": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
+    "peso": 4
   },
   {
     "id": 266,
@@ -2620,16 +2590,6 @@
     "peso": 3
   },
   {
-    "id": 299,
-    "pais": "Venezuela",
-    "fecha_de_relevamiento": "21/10/2025",
-    "question_code": 7.2,
-    "titulo": "Formularios generales INHRR",
-    "proposito_descripcion": "Sección de \"Registro Sanitario\" del portal del INHRR",
-    "enlace": "https://inhrr.gob.ve/?page_id=4163",
-    "peso": 3
-  },
-  {
     "id": 300,
     "pais": "Venezuela",
     "fecha_de_relevamiento": "21/10/2025",
@@ -2647,6 +2607,16 @@
     "titulo": "Borrador de Normas de Buena Práctica Clínica para Ensayos Clínicos (2013)",
     "proposito_descripcion": "Aunque no es una norma vigente, este documento, que estuvo en consulta pública, es la referencia más clara sobre la dirección que la autoridad regulatoria busca tomar para alinear el marco normativo venezolano con los estándares internacionales de BPC.",
     "enlace": "https://inhrr.gob.ve/pdf/pdf_jr/JR-1311-2013.pdf",
+    "peso": 3
+  },
+  {
+    "id": 299,
+    "pais": "Venezuela",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formularios generales INHRR",
+    "proposito_descripcion": "Página de Instructivos y Formularios del INHRR. Incluye la Solicitud de Autorización de Protocolos Clínicos para Especialidades Farmacéuticas (F-RCDM-011) y el Reporte de Eventos Adversos Serios Nacionales en Estudios Clínicos de Especialidades Farmacéuticas (F-RCDM-014).",
+    "enlace": "https://inhrr.gob.ve/?page_id=6182",
     "peso": 3
   },
   {
@@ -3210,6 +3180,16 @@
     "peso": 2
   },
   {
+    "id": 577,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Supremo N° 018-2019-SA",
+    "proposito_descripcion": "Modifica el artículo 9 del Reglamento aprobado por el Decreto Supremo N° 016-2011-SA para incluir a Austria como país de alta vigilancia sanitaria. Contiene la lista vigente de países de alta vigilancia sanitaria, relevante para la autorización de ensayos clínicos con productos aprobados en esos países.",
+    "enlace": "https://www.digemid.minsa.gob.pe/Archivos/Normatividad/2019/DS_018-2019-SA.pdf",
+    "peso": 3
+  },
+  {
     "id": 387,
     "pais": "Perú",
     "fecha_de_relevamiento": "9/3/2026",
@@ -3340,6 +3320,16 @@
     "peso": 3
   },
   {
+    "id": 578,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Directiva Sanitaria N° 006-INS/DIIS-2026",
+    "proposito_descripcion": "Directiva Sanitaria para la conformación y registro de los Comités de Ética en Investigación en el Perú, aprobada por Resolución de Presidencia Ejecutiva N° 000083-2026-INS/PE. Regula el registro general de los comités de ética que conduce el INS.",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2508270-1",
+    "peso": 3
+  },
+  {
     "id": 397,
     "pais": "México",
     "fecha_de_relevamiento": "9/3/2026",
@@ -3377,6 +3367,16 @@
     "titulo": "Ley 2287 de 2023",
     "proposito_descripcion": "Regula el uso de muestras biológicas humanas con fines de investigación biomédica, biotecnológica y epidemiológica, los biobancos y las colecciones biomédicas, y crea el Sistema Nacional de Biobancos.",
     "enlace": "https://www.minsalud.gov.co/Normatividad_Nuevo/Ley%202287%20de%202023.pdf",
+    "peso": 3
+  },
+  {
+    "id": 579,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Directiva Administrativa N° 010-INS/DIIS-2026",
+    "proposito_descripcion": "Regula el procedimiento de autorización de ensayos clínicos en el INS: registro de la solicitud en el REPEC, ingreso por la Mesa de Partes Digital, rondas de evaluación y subsanación, opinión técnica vinculante de DIGEMID y notificación. Aprobada por la Resolución de Gerencia General N° 000080-2026-INS/GG, que derogó el procedimiento aprobado por la Resolución Jefatural N.° 252-2022-J-OPE/INS.",
+    "enlace": "https://cdn.www.gob.pe/uploads/document/file/10895800/8781676-directiva-administrativa-n-010-ins-diis-2026-vs-01.pdf",
     "peso": 3
   },
   {
@@ -3560,6 +3560,36 @@
     "peso": 3
   },
   {
+    "id": 580,
+    "pais": "República Dominicana",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución No. 01-2026 del CONABIOS",
+    "proposito_descripcion": "Exige presentar la certificación o acreditación vigente del país de origen cuando la evaluación ética inicial la realizó un comité de ética internacional; sin ella, el protocolo debe pasar por un comité local certificado por el CONABIOS.",
+    "enlace": "https://conabios.gob.do/wp-content/uploads/2026/08/10.-Resolucion-No.-01-2026.pdf",
+    "peso": 3
+  },
+  {
+    "id": 581,
+    "pais": "República Dominicana",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución No. 02-25 del CONABIOS",
+    "proposito_descripcion": "Agrega un párrafo al artículo 9.3.1 del Manual del CONABIOS sobre menores de 0 a 6 años: Declaración Jurada de Representación Exclusiva del Menor en estudios observacionales o de riesgo mínimo y excepciones al consentimiento en estudios intervencionistas.",
+    "enlace": "https://conabios.gob.do/wp-content/uploads/2025/05/8-Resolucion-No.-02-25-Modificacion-al-articulo-9.3.1-del-Manual.pdf",
+    "peso": 3
+  },
+  {
+    "id": 582,
+    "pais": "República Dominicana",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución No. 01-25 del CONABIOS",
+    "proposito_descripcion": "Fija las tarifas de evaluación del CONABIOS para protocolos, enmiendas y solicitudes de No Objeción, según el patrocinador sea nacional o internacional, y establece que ninguna institución queda exonerada del pago.",
+    "enlace": "https://conabios.gob.do/wp-content/uploads/2025/05/7-Resolucion-No.-01-25-Nuevas-tarifas-y-categorizacion-de-estudios.pdf",
+    "peso": 3
+  },
+  {
     "id": 421,
     "pais": "Ecuador",
     "fecha_de_relevamiento": "abril 2026",
@@ -3567,6 +3597,16 @@
     "titulo": "Registro público de Comités de Ética de Investigación en Seres Humanos (CEISH) - MSP",
     "proposito_descripcion": "Dashboard oficial del Ministerio de Salud Pública con el listado público y actualizado de CEISH aprobados, gestionado por la Dirección Nacional de Investigación en Salud.",
     "enlace": "https://www.arcgis.com/apps/dashboards/cd667a9bd6064179b25e9cc7a88b6c7e",
+    "peso": 3
+  },
+  {
+    "id": 583,
+    "pais": "República Dominicana",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución No. 03-25 del CONABIOS",
+    "proposito_descripcion": "Establece que el CONABIOS no acepta protocolos evaluados inicialmente por comités de ética no certificados por él, fija los requisitos de certificación de los comités y su vigencia de cinco años.",
+    "enlace": "https://conabios.gob.do/wp-content/uploads/2025/08/9.1-Resolucion-03-25.pdf",
     "peso": 3
   },
   {
@@ -3597,6 +3637,36 @@
     "titulo": "Norma para la Habilitación de Biobancos Humanos con Fines de Investigación (Decreto Ejecutivo N° 44026-S)",
     "proposito_descripcion": "Oficializa los requisitos técnicos de habilitación de biobancos humanos con fines de investigación: personal, áreas físicas, sistemas de información y planes de seguridad. Publicado en el Alcance N° 118 a La Gaceta N° 112 del 22 de junio de 2023.",
     "enlace": "https://www.imprentanacional.go.cr/pub/2023/06/22/ALCA118_22_06_2023.pdf",
+    "peso": 3
+  },
+  {
+    "id": 256,
+    "pais": "Trinidad y Tobago",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.3,
+    "titulo": "Detailed Requirements For New Drug Submission",
+    "proposito_descripcion": "Requisitos del Ministerio de Salud para registrar un medicamento nuevo (versión de septiembre de 2025). Detalla los formularios, la tasa y el contenido de los cuatro dossiers de la NDS: datos químicos, farmacéuticos (farmacodinámicos, farmacocinéticos, toxicológicos y clínicos) y de fabricación.",
+    "enlace": "https://health.gov.tt/sites/default/files/2026-01/Detailed%20Requirement%20for%20New%20Drug%20Registration%20September%202025.pdf",
+    "peso": 3
+  },
+  {
+    "id": 253,
+    "pais": "Trinidad y Tobago",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formulario Electrónico Unificado (antiguos Formularios A, B, C y D)",
+    "proposito_descripcion": "Formulario en línea que preveía la Guía para Agentes de 2022 para presentar solicitudes de registro de medicamentos y suplementos. Los requisitos del Ministerio de septiembre de 2025 describen la presentación en papel.",
+    "enlace": "https://forms.gle/nmVuc7bLe6fheipi6",
+    "peso": 3
+  },
+  {
+    "id": 254,
+    "pais": "Trinidad y Tobago",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.2,
+    "titulo": "Formularios de Referencia (PDF)",
+    "proposito_descripcion": "Formularios A, B, C y D de la Solicitud de Nuevo Medicamento (NDS) en PDF. Los requisitos del Ministerio de septiembre de 2025 piden completar los formularios A, B y C.",
+    "enlace": "https://health.gov.tt/sites/default/files/2023-01/New%20Drug%20%20%20and%20Supplemental%20Forms%20A%20B%20C%20and%20D.pdf",
     "peso": 3
   },
   {
@@ -3680,6 +3750,16 @@
     "peso": 4
   },
   {
+    "id": 584,
+    "pais": "Uruguay",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Ley N° 20.446 - Presupuesto Nacional 2025-2029",
+    "proposito_descripcion": "Ley de Presupuesto Nacional 2025-2029. Su artículo 371 crea la Agencia de Vigilancia Sanitaria del Uruguay (AViSU), vinculada al Ministerio de Salud Pública, y le asigna, entre otros cometidos, autorizar y fiscalizar ensayos clínicos.",
+    "enlace": "https://www.impo.com.uy/bases/leyes-originales/20446-2025/371",
+    "peso": 3
+  },
+  {
     "id": 447,
     "pais": "Colombia",
     "fecha_de_relevamiento": "junio 2026",
@@ -3687,6 +3767,16 @@
     "titulo": "Guía para la presentación de las enmiendas, nuevos centros, nuevos investigadores y consentimientos informados de protocolos de investigación (ASS-RSA-GU031)",
     "proposito_descripcion": "Lineamientos para la presentación ante el INVIMA de enmiendas (relevantes y no relevantes), nuevos centros o instituciones, nuevos investigadores principales y versiones actualizadas de consentimientos informados asociados a protocolos de estudios clínicos con medicamentos.",
     "enlace": "https://www.invima.gov.co/biblioteca/download/144050",
+    "peso": 3
+  },
+  {
+    "id": 585,
+    "pais": "Uruguay",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.3,
+    "titulo": "Listado de Comités de Ética en Investigación Institucionales acreditados (MSP)",
+    "proposito_descripcion": "Listado público de los Comités de Ética en Investigación Institucionales (CEII) acreditados, publicado por el Ministerio de Salud Pública en la sección de la Comisión Nacional de Ética en Investigación.",
+    "enlace": "https://www.gub.uy/ministerio-salud-publica/sites/ministerio-salud-publica/files/inline-files/CEII%20ACREDITADOS.pdf",
     "peso": 3
   },
   {
@@ -3758,6 +3848,16 @@
     "proposito_descripcion": "Ingredientes farmacéuticos activos que requieren estudios comparativos in vivo de biodisponibilidad para demostrar equivalencia terapéutica, en su Edición 2. \n",
     "enlace": "https://www.cecmed.cu/sites/default/files/adjuntos/Reglamentacion/Res.No_.86.%20Regulacion%20M%20122-24%20.IFAs_.pdf",
     "peso": 2
+  },
+  {
+    "id": 586,
+    "pais": "Venezuela",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.3,
+    "titulo": "Proyecto de Norma de autorización, ejecución, evaluación y seguimiento de ensayos clínicos (consulta pública, 2026)",
+    "proposito_descripcion": "Proyecto de norma sometido a consulta pública por el INHRR. No está vigente. Prevé la aprobación previa de un comité de ética acreditado, una base de datos nacional de registro de ensayos clínicos y plazos de notificación de eventos adversos.",
+    "enlace": "https://inhrr.gob.ve/?page_id=4390",
+    "peso": 3
   },
   {
     "id": 209,
@@ -4580,16 +4680,6 @@
     "peso": 4
   },
   {
-    "id": 265,
-    "pais": "Perú",
-    "fecha_de_relevamiento": "10/10/2025",
-    "question_code": 7.1,
-    "titulo": "Resolución Jefatural N.° 252-2022-J-OPE/INS.",
-    "proposito_descripcion": "Modifica y complementa el procedimiento de autorización de ensayos clínicos.",
-    "enlace": "https://www.gob.pe/institucion/ins/normas-legales/3689274-252-2022-j-ope-ins",
-    "peso": 4
-  },
-  {
     "id": 280,
     "pais": "República Dominicana",
     "fecha_de_relevamiento": "17/10/2025",
@@ -4617,6 +4707,16 @@
     "titulo": "Acuerdo No. 194-ARSA-2025 (Reglamento Especial para la Farmacovigilancia)",
     "proposito_descripcion": "Este reglamento establece las disposiciones para el control de la seguridad de los medicamentos. Su Capítulo IX regula específicamente las obligaciones, plazos y formatos para la notificación de eventos adversos en ensayos clínicos.",
     "enlace": "https://www.tsc.gob.hn/web/leyes/Acuerdo-194-ARSA-2025.pdf",
+    "peso": 4
+  },
+  {
+    "id": 265,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución Jefatural N.° 252-2022-J-OPE/INS",
+    "proposito_descripcion": "Derogada. Aprobaba el Procedimiento de autorización de ensayos clínicos; fue derogada por la Resolución de Gerencia General N° 000080-2026-INS/GG, que aprobó la Directiva Administrativa N° 010-INS/DIIS-2026.",
+    "enlace": "https://www.gob.pe/institucion/ins/normas-legales/3689274-252-2022-j-ope-ins",
     "peso": 4
   },
   {
@@ -5170,16 +5270,6 @@
     "peso": 2
   },
   {
-    "id": 382,
-    "pais": "Uruguay",
-    "fecha_de_relevamiento": "9/3/2026",
-    "question_code": 7.1,
-    "titulo": "Decreto N 18/020",
-    "proposito_descripcion": "Tiene por finalidad aprobar el reglamento que establece los requisitos y procedimientos para el registro, producción, importación, exportación y comercialización de medicamentos de uso humano en Uruguay",
-    "enlace": "https://www.impo.com.uy/bases/decretos/18-2020",
-    "peso": 4
-  },
-  {
     "id": 384,
     "pais": "Perú",
     "fecha_de_relevamiento": "9/3/2026",
@@ -5187,26 +5277,6 @@
     "titulo": "Decreto Supremo N° 010-2025-SA",
     "proposito_descripcion": "Aprueba el Texto Único de Procedimientos Administrativos del Instituto Nacional de Salud, que como anexo forma parte integrante del presente Decreto Supremo.",
     "enlace": "https://www.gob.pe/institucion/minsa/normas-legales/6924452-010-2025-sa",
-    "peso": 3
-  },
-  {
-    "id": 385,
-    "pais": "Perú",
-    "fecha_de_relevamiento": "9/3/2026",
-    "question_code": 7.1,
-    "titulo": "Resolución de Presidencia Ejecutiva N° 006- 2023-PE/INS",
-    "proposito_descripcion": "Aprueba el Texto Integrado del Reglamento de Organización y Funciones del Instituto Nacional de Salud",
-    "enlace": "https://cdn.www.gob.pe/uploads/document/file/4721528/RPE%20N%C2%B0006-2023%20Aprobacion%20de%20Texto%20Integrado%20del%20ROF%20INS.pdf?v=1687578643",
-    "peso": 3
-  },
-  {
-    "id": 386,
-    "pais": "Perú",
-    "fecha_de_relevamiento": "9/3/2026",
-    "question_code": 7.1,
-    "titulo": "Decreto Supremo No. 016-2011-SA.",
-    "proposito_descripcion": "Aprueban Reglamento para el Registro, Control y Vigilancia Sanitaria de Productos Farmacéuticos, Dispositivos Médicos y Productos Sanitarios.",
-    "enlace": "https://www.gob.pe/institucion/minsa/normas-legales/243290-016-2011-sa",
     "peso": 3
   },
   {
@@ -5327,6 +5397,36 @@
     "titulo": "Decreto Ejecutivo N° 1843 de 2014",
     "proposito_descripcion": "Decreto Ejecutivo que crea y reglamenta el Comité Nacional de Bioética de la Investigación (CNBI) de Panamá, estableciendo su estructura, funciones, composición y procedimientos, constituyéndolo como ente rector y autoridad máxima sobre todos los comités institucionales de bioética del país. Derogado por el Decreto Ejecutivo N° 21 de 23 de abril de 2026 (artículo 104).",
     "enlace": "https://cnbi.senacyt.gob.pa/wp-content/uploads/2019/07/Decreto-Ejecutivo-N1843-del-16-de-diciembre-de-2014-unificado.pdf",
+    "peso": 4
+  },
+  {
+    "id": 386,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "9/3/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto Supremo No. 016-2011-SA",
+    "proposito_descripcion": "Aprueban Reglamento para el Registro, Control y Vigilancia Sanitaria de Productos Farmacéuticos, Dispositivos Médicos y Productos Sanitarios.",
+    "enlace": "https://www.gob.pe/institucion/minsa/normas-legales/243290-016-2011-sa",
+    "peso": 3
+  },
+  {
+    "id": 385,
+    "pais": "Perú",
+    "fecha_de_relevamiento": "9/3/2026",
+    "question_code": 7.1,
+    "titulo": "Resolución de Presidencia Ejecutiva N° 006-2023-PE/INS",
+    "proposito_descripcion": "Aprueba el Texto Integrado del Reglamento de Organización y Funciones del Instituto Nacional de Salud",
+    "enlace": "https://cdn.www.gob.pe/uploads/document/file/4721528/RPE%20N%C2%B0006-2023%20Aprobacion%20de%20Texto%20Integrado%20del%20ROF%20INS.pdf?v=1687578643",
+    "peso": 3
+  },
+  {
+    "id": 382,
+    "pais": "Uruguay",
+    "fecha_de_relevamiento": "18/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto N° 18/020",
+    "proposito_descripcion": "Tiene por finalidad aprobar el reglamento que establece los requisitos y procedimientos para el registro, producción, importación, exportación y comercialización de medicamentos de uso humano en Uruguay",
+    "enlace": "https://www.impo.com.uy/bases/decretos/18-2020",
     "peso": 4
   },
   {
