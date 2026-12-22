@@ -3210,16 +3210,6 @@
     "peso": 3
   },
   {
-    "id": 63,
-    "pais": "Chile",
-    "fecha_de_relevamiento": "07/12/2026",
-    "question_code": 7.2,
-    "titulo": "Planilla: Información de Saldos de Productos sin utilizar de Estudios Clínicos",
-    "proposito_descripcion": "Informa al ISP sobre los saldos remanentes de PI no utilizados al término del estudio, siendo obligatoria en caso de cierre o no renovación.",
-    "enlace": "https://www.ispch.gob.cl/sites/default/files/Formulario%20Cierre%20de%20Centro%20que%20participa%20en%20Estudio%20Cl%C3%ADnico_0.doc",
-    "peso": 3
-  },
-  {
     "id": 64,
     "pais": "Chile",
     "fecha_de_relevamiento": "07/12/2026",
@@ -5667,6 +5657,16 @@
     "titulo": "Instructivo Externo IE-B.3.3.1-EC-07 - Informes de seguimiento y seguridad de ensayos clínicos",
     "proposito_descripcion": "Procedimiento de la ARCSA para presentar y revisar los informes de avance semestrales, el DSUR y el informe final de los ensayos clínicos. Versión 1.0, octubre de 2025.",
     "enlace": "https://www.controlsanitario.gob.ec/wp-content/uploads/downloads/2025/10/IE-B.3.3.1-EC-07_Presentacion_revision-de-informes-de-seguimiento.pdf",
+    "peso": 3
+  },
+  {
+    "id": 63,
+    "pais": "Chile",
+    "fecha_de_relevamiento": "22/12/2026",
+    "question_code": 7.2,
+    "titulo": "Planilla: Información de Saldos de Productos sin utilizar de Estudios Clínicos",
+    "proposito_descripcion": "Informa al ISP sobre los saldos remanentes de PI no utilizados al término del estudio, siendo obligatoria en caso de cierre o no renovación.",
+    "enlace": "https://www.ispch.cl/wp-content/uploads/2021/01/Planilla-Informaci%C3%B3n-de-Saldos-de-Productos-sin-utilizar-de-Estudios-Cl%C3%ADnicos.xlsx",
     "peso": 3
   }
 ]
