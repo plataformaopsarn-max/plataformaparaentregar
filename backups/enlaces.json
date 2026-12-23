@@ -5610,16 +5610,6 @@
     "peso": 3
   },
   {
-    "id": 449,
-    "pais": "Colombia",
-    "fecha_de_relevamiento": "junio 2026",
-    "question_code": 7.1,
-    "titulo": "Decreto 1081 de 2015",
-    "proposito_descripcion": "Decreto Único Reglamentario del Sector Presidencia de la República, que compila normas reglamentarias de la Ley 1581 de 2012, en particular las relativas al Registro Nacional de Bases de Datos administrado por la Superintendencia de Industria y Comercio.",
-    "enlace": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=62512",
-    "peso": 3
-  },
-  {
     "id": 450,
     "pais": "Perú",
     "fecha_de_relevamiento": "junio 2026",
@@ -5667,6 +5657,16 @@
     "titulo": "Planilla: Información de Saldos de Productos sin utilizar de Estudios Clínicos",
     "proposito_descripcion": "Informa al ISP sobre los saldos remanentes de PI no utilizados al término del estudio, siendo obligatoria en caso de cierre o no renovación.",
     "enlace": "https://www.ispch.cl/wp-content/uploads/2021/01/Planilla-Informaci%C3%B3n-de-Saldos-de-Productos-sin-utilizar-de-Estudios-Cl%C3%ADnicos.xlsx",
+    "peso": 3
+  },
+  {
+    "id": 449,
+    "pais": "Colombia",
+    "fecha_de_relevamiento": "23/12/2026",
+    "question_code": 7.1,
+    "titulo": "Decreto 1081 de 2015",
+    "proposito_descripcion": "Decreto Único Reglamentario del Sector Presidencia de la República, que compila normas reglamentarias de la Ley 1581 de 2012, en particular las relativas al Registro Nacional de Bases de Datos administrado por la Superintendencia de Industria y Comercio.",
+    "enlace": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=73593",
     "peso": 3
   }
 ]
